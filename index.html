@@ -1,12 +1,12 @@
-<!DOCTYPE html>
+\<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#1b2a4a">
-<meta name="description" content="Berkas Kasus 037: Kasus Sandi Invers — Media Pembelajaran Interaktif Matematika SMA bertema Detektif Conan (Relasi, Fungsi, Fungsi Komposisi & Fungsi Invers).">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%238c1d18'/%3E%3Ccircle cx='32' cy='24' r='10' fill='%23f5f0e6'/%3E%3Cpath d='M25 31 L39 31 L43 52 L21 52 Z' fill='%23f5f0e6'/%3E%3C/svg%3E">
-<title>Berkas Kasus 037: Kasus Sandi Invers — Detektif Conan × Matematika SMA</title>
+<meta name="theme-color" content="#1a2947">
+<meta name="description" content="Berkas Kasus 037: Kasus Sandi Invers — Investigasi Per-Pos Detektif Conan untuk Matematika SMA: Relasi, Fungsi, Fungsi Komposisi & Fungsi Invers.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%238c1d18'/%3E%3Ccircle cx='32' cy='24' r='10' fill='%23f4efe4'/%3E%3Cpath d='M25 31 L39 31 L43 52 L21 52 Z' fill='%23f4efe4'/%3E%3C/svg%3E">
+<title>Berkas Kasus 037: Kasus Sandi Invers — Investigasi Per-Pos</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -64,10 +64,10 @@ button{cursor:pointer}
 }
 #cover.gone{opacity:0;visibility:hidden;pointer-events:none}
 .dossier-cover{
-  width:min(580px,100%);
+  width:min(600px,100%);
   background:var(--card);
   border-radius:12px;
-  padding:30px 28px 24px;
+  padding:28px 28px 22px;
   box-shadow:0 28px 70px rgba(0,0,0,.52), 0 0 0 1px rgba(255,255,255,.22);
   border-top:6px solid var(--navy);
   position:relative;overflow:hidden;text-align:center;
@@ -77,10 +77,8 @@ button{cursor:pointer}
   background:var(--red);color:#fff;font-family:var(--mono);font-size:10px;font-weight:700;
   letter-spacing:.16em;padding:4px 36px;transform:rotate(38deg);
 }
-.cover-hero{
-  display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:14px;
-}
-.cover-portrait{width:86px;height:86px;flex-shrink:0}
+.cover-hero{display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.cover-portrait{width:84px;height:84px;border-radius:50%;overflow:hidden;border:2.5px solid var(--navy)}
 .cover-eyebrow{
   font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.16em;
   color:var(--red);text-transform:uppercase;margin-bottom:6px;
@@ -89,21 +87,19 @@ button{cursor:pointer}
   font-family:var(--serif);font-size:clamp(24px,4.6vw,34px);font-weight:700;
   color:var(--navy);line-height:1.18;letter-spacing:-.01em;
 }
-.cover-sub{
-  font-size:13.5px;color:var(--ink2);max-width:450px;margin:10px auto 16px;
-}
+.cover-sub{font-size:13.5px;color:var(--ink2);max-width:460px;margin:9px auto 14px}
 .cover-card-teaser{
   background:var(--paper);border:1px dashed var(--line2);border-radius:8px;
-  padding:11px 14px;margin:0 auto 18px;max-width:460px;text-align:left;
+  padding:10px 14px;margin:0 auto 16px;max-width:470px;text-align:left;
   display:flex;gap:12px;align-items:center;
 }
 .cover-card-teaser svg{width:34px;height:34px;flex-shrink:0}
 .cover-card-teaser p{font-size:12.5px;color:var(--ink2);line-height:1.45}
 .cover-card-teaser b{color:var(--navy)}
-.cover-pills{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.cover-pills{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin-bottom:16px}
 .cover-pills span{
   font-family:var(--mono);font-size:11px;color:var(--navy);
-  background:var(--paper2);border:1px solid var(--line);border-radius:4px;padding:4px 9px;
+  background:var(--paper2);border:1px solid var(--line);border-radius:4px;padding:4px 8px;
 }
 .cover-form{
   display:grid;grid-template-columns:1.45fr 1fr;gap:10px;text-align:left;margin-bottom:16px;
@@ -164,7 +160,7 @@ header.topbar{
   border-bottom:1.5px solid var(--line);
 }
 .top-inner{
-  width:min(860px,100%);margin:0 auto;padding:10px 16px;
+  width:min(900px,100%);margin:0 auto;padding:10px 16px;
   display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
 }
 .brand{display:flex;align-items:center;gap:10px;background:none;border:none;text-align:left;padding:0}
@@ -174,11 +170,11 @@ header.topbar{
 
 .steps{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
 .step-btn{
-  padding:6px 10px;border-radius:6px;border:1px solid transparent;
-  background:transparent;color:var(--muted);font-size:12.5px;font-weight:600;
-  display:inline-flex;align-items:center;gap:5px;transition:all .15s;
+  padding:6px 9px;border-radius:6px;border:1px solid transparent;
+  background:transparent;color:var(--muted);font-size:12px;font-weight:600;
+  display:inline-flex;align-items:center;gap:4px;transition:all .15s;
 }
-.step-btn .sn{font-family:var(--mono);font-size:11px;opacity:.75}
+.step-btn .sn{font-family:var(--mono);font-size:10.5px;opacity:.8}
 .step-btn:hover:not(:disabled){color:var(--navy);background:var(--paper2)}
 .step-btn.active{background:var(--navy);color:#fff}
 .step-btn.done:not(.active){color:var(--green)}
@@ -193,10 +189,19 @@ header.topbar{
 .tool-btn.on{background:var(--navy);border-color:var(--navy);color:#fff}
 .tool-btn.red-on{background:var(--red);border-color:var(--red);color:#fff}
 
-/* ================= MAIN WRAP ================= */
-main.wrap{
-  width:min(820px,100%);margin:0 auto;padding:22px 16px 72px;
+/* ================= SEQUENTIAL POS TKP MAP STRIP ================= */
+.trail-wrap{width:min(860px,100%);margin:16px auto 0;padding:0 16px}
+.trail-card{
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:11px 14px;box-shadow:0 4px 16px rgba(26,41,71,.045);
 }
+.trail-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.trail-lbl{font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.12em;color:var(--navy);text-transform:uppercase}
+.trail-stat{font-family:var(--mono);font-size:11px;color:var(--red);font-weight:600}
+.trail-card svg{width:100%;height:auto;display:block}
+
+/* ================= MAIN WRAP ================= */
+main.wrap{width:min(860px,100%);margin:0 auto;padding:16px 16px 72px}
 .screen{display:none;animation:fadeUp .28s ease}
 .screen.active{display:block}
 @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -207,29 +212,51 @@ main.wrap{
   border-radius:var(--r);
   padding:28px 26px;
   box-shadow:0 6px 24px rgba(26,41,71,.055);
-  position:relative;
 }
 @media(max-width:560px){.sheet{padding:20px 16px}}
 .kicker{
-  font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.14em;
+  font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.14em;
   text-transform:uppercase;color:var(--red);margin-bottom:6px;
 }
 .page-h1{
   font-family:var(--serif);font-size:clamp(22px,4vw,28px);font-weight:700;
   color:var(--navy);line-height:1.28;margin-bottom:8px;
 }
-.lead{font-size:14.5px;color:var(--ink2);margin-bottom:20px}
+.lead{font-size:14.5px;color:var(--ink2);margin-bottom:18px}
 
-/* ================= MANGA CHARACTER DIALOGUE PANEL ================= */
+/* ================= POS SUB-STEP SWITCH (MATERI vs DEDUKSI) ================= */
+.pos-switch{
+  display:grid;grid-template-columns:1fr 1fr;gap:8px;
+  background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:6px;
+  margin-bottom:20px;
+}
+@media(max-width:480px){.pos-switch{grid-template-columns:1fr}}
+.ps-btn{
+  padding:10px 14px;border-radius:7px;border:1px solid transparent;
+  background:transparent;font-size:13.5px;font-weight:600;color:var(--ink2);
+  display:flex;align-items:center;justify-content:center;gap:8px;transition:all .15s;
+}
+.ps-btn:hover{color:var(--navy)}
+.ps-btn.active{background:var(--navy);color:#fff;box-shadow:0 3px 10px rgba(26,41,71,.18)}
+.ps-badge{
+  font-family:var(--mono);font-size:10.5px;padding:2px 7px;border-radius:99px;
+  background:rgba(26,41,71,.1);color:var(--navy);
+}
+.ps-btn.active .ps-badge{background:rgba(255,255,255,.22);color:#fff}
+
+.pos-pane{display:none}
+.pos-pane.active{display:block;animation:fadeUp .22s ease}
+
+/* ================= MANGA DIALOGUE PANEL ================= */
 .manga-dialogue{
   display:flex;gap:14px;align-items:center;
   background:var(--paper);border:1.5px solid var(--line2);border-radius:10px;
-  padding:13px 15px;margin:16px 0 20px;position:relative;
+  padding:13px 15px;margin:14px 0 18px;
 }
 .manga-dialogue.accent-red{border-left:4px solid var(--red)}
 .manga-dialogue.accent-navy{border-left:4px solid var(--navy)}
 .portrait-frame{
-  width:64px;height:64px;border-radius:50%;flex-shrink:0;
+  width:60px;height:60px;border-radius:50%;flex-shrink:0;
   background:#fff;border:2px solid var(--navy);overflow:hidden;
   box-shadow:0 3px 10px rgba(26,41,71,.12);position:relative;
 }
@@ -245,40 +272,30 @@ main.wrap{
   text-transform:uppercase;color:var(--navy);margin-bottom:3px;
 }
 .md-text{font-size:13.8px;color:var(--ink);line-height:1.52}
-@media(max-width:480px){.portrait-frame{width:52px;height:52px}}
+@media(max-width:480px){.portrait-frame{width:50px;height:50px}}
 
-/* ================= SUSPECT DOSSIER STRIP (DISCREET, COLLAPSIBLE) ================= */
+/* ================= SUSPECT STATUS BAR ================= */
 .suspect-strip{
-  background:var(--paper);border:1px solid var(--line2);border-radius:9px;
-  padding:12px 14px;margin-bottom:18px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:18px;
 }
-.ss-head{
-  display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;
-  margin-bottom:10px;
-}
-.ss-title{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--navy);text-transform:uppercase}
-.ss-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-@media(max-width:600px){.ss-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.suspect-strip{grid-template-columns:1fr}}
 .suspect-card{
   background:#fff;border:1px solid var(--line);border-radius:7px;padding:9px 10px;
-  display:flex;align-items:center;gap:9px;position:relative;overflow:hidden;transition:all .2s;
+  display:flex;align-items:center;gap:9px;transition:all .2s;
 }
-.suspect-card.cleared{opacity:.68;border-color:var(--green);background:var(--greensoft)}
+.suspect-card.cleared{opacity:.76;border-color:var(--green);background:var(--greensoft)}
 .suspect-card.culprit{border-color:var(--red);background:var(--redsoft)}
-.sc-av{width:34px;height:34px;border-radius:50%;flex-shrink:0;border:1.5px solid var(--line2);background:var(--paper);display:grid;place-items:center;font-family:var(--mono);font-size:12px;font-weight:700;color:var(--navy)}
+.sc-av{width:32px;height:32px;border-radius:50%;flex-shrink:0;border:1.5px solid var(--line2);background:var(--paper);display:grid;place-items:center;font-family:var(--mono);font-size:12px;font-weight:700;color:var(--navy)}
 .sc-info{min-width:0;flex:1}
 .sc-name{font-size:12.5px;font-weight:700;color:var(--ink);line-height:1.2}
 .sc-role{font-size:11px;color:var(--muted)}
-.sc-tag{
-  font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.08em;
-  padding:2px 6px;border-radius:3px;border:1px solid var(--line2);color:var(--muted);
-}
+.sc-tag{font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.08em;padding:2px 6px;border-radius:3px;border:1px solid var(--line2);color:var(--muted)}
 .suspect-card.cleared .sc-tag{border-color:var(--green);color:var(--green)}
 .suspect-card.culprit .sc-tag{border-color:var(--red);color:var(--red)}
 
-/* ================= CALLING CARD MODAL (KAITOU KID INTERLUDE) ================= */
+/* ================= CALLING CARD MODAL (BETWEEN POS) ================= */
 .kid-overlay{
-  position:fixed;inset:0;z-index:130;background:rgba(20,22,30,.72);backdrop-filter:blur(5px);
+  position:fixed;inset:0;z-index:140;background:rgba(20,22,30,.72);backdrop-filter:blur(5px);
   display:none;align-items:center;justify-content:center;padding:18px;
 }
 .kid-overlay.open{display:flex}
@@ -287,12 +304,10 @@ main.wrap{
   padding:26px 24px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.45);
   position:relative;animation:fadeUp .24s ease;
 }
-.kid-card::before{
-  content:'';position:absolute;inset:7px;border:1px dashed var(--line2);border-radius:6px;pointer-events:none;
-}
-.kid-kicker{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--red);font-weight:700;margin-bottom:8px}
+.kid-card::before{content:'';position:absolute;inset:7px;border:1px dashed var(--line2);border-radius:6px;pointer-events:none}
+.kid-kicker{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--red);font-weight:700;margin-bottom:8px}
 .kid-title{font-family:var(--serif);font-size:21px;color:var(--navy);margin-bottom:10px}
-.kid-msg{font-family:var(--serif);font-style:italic;font-size:14.5px;color:var(--ink2);line-height:1.65;margin-bottom:16px}
+.kid-msg{font-family:var(--serif);font-style:italic;font-size:14.2px;color:var(--ink2);line-height:1.65;margin-bottom:16px}
 .kid-sign{font-family:var(--mono);font-size:12px;color:var(--navy);font-weight:600;margin-bottom:16px}
 
 /* ================= OBJECTIVES ================= */
@@ -312,20 +327,7 @@ main.wrap{
 .obj-item.checked .obj-box{background:var(--green);border-color:var(--green);color:#fff}
 .obj-text{font-size:14px;color:var(--ink);flex:1}
 
-/* ================= MATERI & 3 INTERACTIVE LABS ================= */
-.tab-bar{
-  display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px;
-  border-bottom:1.5px solid var(--line);padding-bottom:10px;
-}
-.tab-btn{
-  padding:8px 14px;border-radius:7px;font-size:13px;font-weight:600;
-  background:transparent;border:1px solid transparent;color:var(--ink2);transition:all .15s;
-}
-.tab-btn:hover{background:var(--paper2);color:var(--navy)}
-.tab-btn.active{background:var(--navy);color:#fff}
-.tab-panel{display:none}
-.tab-panel.active{display:block}
-
+/* ================= THEORY & 3 SIMULATORS ================= */
 .theory h3{font-family:var(--serif);font-size:17px;color:var(--navy);margin:14px 0 7px}
 .theory h3:first-child{margin-top:0}
 .theory p{font-size:14.5px;color:var(--ink2);margin-bottom:10px}
@@ -344,9 +346,7 @@ main.wrap{
   background:var(--paper);border:1.5px solid var(--line2);border-radius:10px;
   padding:16px;margin:16px 0;
 }
-.tool-head{
-  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px;
-}
+.tool-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
 .tool-title{font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
 .preset-bar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
 .chip-btn{
@@ -381,7 +381,6 @@ main.wrap{
 .type-card h4{font-family:var(--mono);font-size:11.5px;color:var(--navy);margin-bottom:6px;letter-spacing:.06em}
 .type-card p{font-size:12px;color:var(--muted);margin-top:5px;line-height:1.4}
 
-/* SIMULATOR 2 & 3 CONTROLS */
 .slider-row{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:12px}
 @media(max-width:620px){.slider-row{grid-template-columns:repeat(2,1fr)}}
 .sl-item{background:#fff;border:1px solid var(--line);border-radius:7px;padding:8px}
@@ -418,37 +417,28 @@ main.wrap{
 }
 .ex-steps li small{display:block;font-family:var(--mono);font-size:10.5px;color:var(--red);text-transform:uppercase;margin-bottom:2px}
 
-/* ================= DEDUCTION QUIZ + BUILT-IN SCRATCHPAD ================= */
+/* ================= PER-POS QUIZ ================= */
 .q-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
 .q-meta{font-family:var(--mono);font-size:11.5px;font-weight:700;color:var(--red);letter-spacing:.08em;text-transform:uppercase}
 .q-score{font-family:var(--mono);font-size:12.5px;font-weight:600;color:var(--navy)}
 .prog-track{height:6px;border-radius:99px;background:var(--paper2);overflow:hidden;margin-bottom:12px}
 .prog-fill{height:100%;background:var(--navy);width:0;transition:width .35s ease}
-.q-dots{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:16px}
+.q-dots{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
 .q-dot{
-  width:28px;height:28px;border-radius:6px;font-family:var(--mono);font-size:11.5px;font-weight:600;
+  width:32px;height:30px;border-radius:6px;font-family:var(--mono);font-size:12px;font-weight:600;
   border:1px solid var(--line2);background:#fff;color:var(--muted);display:grid;place-items:center;
 }
 .q-dot.cur{border-color:var(--navy);background:var(--navy);color:#fff}
 .q-dot.ok{border-color:var(--green);background:var(--greensoft);color:var(--green)}
 .q-dot.bad{border-color:var(--red);background:var(--redsoft);color:var(--red)}
 
-.case-premise{
-  font-size:13.5px;color:var(--ink2);font-style:italic;
-  padding:10px 14px;border-radius:7px;background:var(--paper);
-  border-left:3px solid var(--red);margin-bottom:14px;
-}
-.q-text{
-  font-family:var(--serif);font-size:17px;font-weight:700;color:var(--ink);
-  line-height:1.5;margin-bottom:14px;
-}
+.q-text{font-family:var(--serif);font-size:17px;font-weight:700;color:var(--ink);line-height:1.5;margin-bottom:14px}
 .hint-panel{
   display:none;padding:10px 13px;border-radius:7px;margin-bottom:14px;
   background:#fffbeb;border:1px solid #d9b65c;font-size:13px;color:#5c450d;
 }
 .hint-panel.show{display:block}
 
-/* SCRATCHPAD DRAWER */
 .scratch-wrap{
   display:none;margin-bottom:14px;background:#fff;border:1.5px solid var(--line2);
   border-radius:8px;padding:10px;
@@ -457,11 +447,9 @@ main.wrap{
 .scratch-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
 .scratch-bar span{font-family:var(--mono);font-size:11px;font-weight:600;color:var(--navy);text-transform:uppercase}
 .scratch-tools{display:flex;gap:6px;flex-wrap:wrap}
-#scratchCanvas{
-  width:100%;height:175px;display:block;border-radius:6px;border:1px solid var(--line);
-  background:
-    repeating-linear-gradient(0deg, transparent 0 24px, rgba(26,41,71,.07) 24px 25px),
-    #fffdf8;
+.scratch-canvas{
+  width:100%;height:170px;display:block;border-radius:6px;border:1px solid var(--line);
+  background:repeating-linear-gradient(0deg, transparent 0 24px, rgba(26,41,71,.07) 24px 25px), #fffdf8;
   touch-action:none;cursor:crosshair;
 }
 
@@ -469,8 +457,7 @@ main.wrap{
 .opt{
   width:100%;text-align:left;padding:12px 14px;border-radius:8px;
   background:#fff;border:1.5px solid var(--line2);
-  display:flex;align-items:center;gap:12px;font-size:14px;color:var(--ink);
-  transition:border-color .15s, background .15s;
+  display:flex;align-items:center;gap:12px;font-size:14px;color:var(--ink);transition:all .15s;
 }
 .opt:hover:not(:disabled){border-color:var(--navy);background:var(--paper)}
 .opt .ltr{
@@ -493,15 +480,21 @@ main.wrap{
 .fb-title{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--ink)}
 .ink-stamp{
   font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.14em;
-  padding:2px 8px;border:1.5px solid var(--green);color:var(--green);border-radius:3px;
-  transform:rotate(-3deg);
+  padding:2px 8px;border:1.5px solid var(--green);color:var(--green);border-radius:3px;transform:rotate(-3deg);
 }
 .fb-card.bad .ink-stamp{border-color:var(--red);color:var(--red)}
 .fb-body{font-size:13.5px;color:var(--ink);line-height:1.6}
 .q-foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
 .kbd-line{font-family:var(--mono);font-size:11px;color:var(--muted)}
 
-/* ================= REFLECTION ================= */
+.pos-cleared-banner{
+  padding:18px;border-radius:9px;text-align:center;
+  background:var(--greensoft);border:1.5px solid var(--green);margin-bottom:16px;
+}
+.pos-cleared-banner h3{font-family:var(--serif);font-size:20px;color:var(--navy);margin-bottom:6px}
+.pos-cleared-banner p{font-size:13.8px;color:var(--ink2);max-width:480px;margin:0 auto 14px}
+
+/* ================= REFLECTION & CASE CLOSED ================= */
 .rq{padding:15px;border-radius:8px;background:#fff;border:1px solid var(--line);margin-bottom:12px}
 .rq h4{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:8px}
 .rq h4 span{font-family:var(--mono);color:var(--red);margin-right:6px}
@@ -522,11 +515,9 @@ main.wrap{
 .err-txt{color:var(--red);font-size:13px;font-weight:600;margin-bottom:10px;display:none}
 .err-txt.show{display:block}
 
-/* ================= CASE CLOSED FINALE ================= */
 .closed-box{
   text-align:center;padding:26px 20px;border-radius:10px;
   background:#fff;border:1.5px solid var(--line2);margin-bottom:18px;
-  position:relative;overflow:hidden;
 }
 .rubber-stamp{
   display:inline-block;padding:6px 18px;border:3px solid var(--red);border-radius:5px;
@@ -534,10 +525,7 @@ main.wrap{
   transform:rotate(-4deg);margin-bottom:12px;
   animation:stampSlam .42s cubic-bezier(.2,.95,.3,1.1) both;
 }
-@keyframes stampSlam{
-  0%{opacity:0;transform:scale(2.4) rotate(-14deg)}
-  100%{opacity:1;transform:scale(1) rotate(-4deg)}
-}
+@keyframes stampSlam{0%{opacity:0;transform:scale(2.3) rotate(-14deg)}100%{opacity:1;transform:scale(1) rotate(-4deg)}}
 .rank-title{font-family:var(--serif);font-size:27px;font-weight:700;color:var(--navy)}
 .rank-who{font-family:var(--mono);font-size:12px;color:var(--muted);margin:4px 0 10px}
 .rank-desc{font-size:14px;color:var(--ink2);max-width:500px;margin:0 auto}
@@ -569,17 +557,17 @@ main.wrap{
 </head>
 <body class="cover-open">
 
-<!-- ICONIC KEYHOLE WIPE -->
+<!-- KEYHOLE WIPE -->
 <div id="keyholeWipe" aria-hidden="true">
   <svg viewBox="0 0 180 240" fill="none">
     <path d="M90 26C60 26 36 50 36 80C36 100 47 117 64 127L46 214H134L116 127C133 117 144 100 144 80C144 50 120 26 90 26Z" fill="#f4efe4"/>
   </svg>
 </div>
 
-<!-- KAITOU KID CALLING CARD INTERLUDE -->
+<!-- PHANTOM X CALLING CARD (UNLOCK NEXT POS) -->
 <div class="kid-overlay" id="kidModal" role="dialog" aria-modal="true" aria-labelledby="kidTitle">
   <div class="kid-card">
-    <div class="kid-kicker" id="kidKicker">SURAT PANGGILAN · PHANTOM X</div>
+    <div class="kid-kicker" id="kidKicker">POS TUNTAS · SURAT PANGGILAN</div>
     <svg width="56" height="56" viewBox="0 0 64 64" style="margin:0 auto 10px;display:block" aria-hidden="true">
       <rect x="16" y="10" width="32" height="22" rx="2" fill="#fcf9f2" stroke="#1a2947" stroke-width="2.2"/>
       <rect x="10" y="30" width="44" height="5" rx="2" fill="#1a2947"/>
@@ -587,10 +575,10 @@ main.wrap{
       <circle cx="40" cy="45" r="7" fill="none" stroke="#1a2947" stroke-width="2"/>
       <path d="M47 45 Q53 50 49 58" fill="none" stroke="#9e1b1b" stroke-width="1.8"/>
     </svg>
-    <h3 class="kid-title" id="kidTitle">Tantangan Pertama Terbuka</h3>
+    <h3 class="kid-title" id="kidTitle">TKP Berikutnya Terbuka!</h3>
     <p class="kid-msg" id="kidMsg"></p>
-    <div class="kid-sign" id="kidSign">— Pencuri Sandi, Menara Jam Beika</div>
-    <button class="btn btn-navy" type="button" id="kidCloseBtn">Lanjutkan Investigasi &rarr;</button>
+    <div class="kid-sign">— Phantom X, Pencuri Sandi Beika</div>
+    <button class="btn btn-navy" type="button" id="kidNextBtn">Masuk ke Pos Berikutnya &rarr;</button>
   </div>
 </div>
 
@@ -599,13 +587,13 @@ main.wrap{
 <!-- ================= COVER PAGE ================= -->
 <section id="cover" aria-label="Sampul Berkas Kasus">
   <div class="dossier-cover">
-    <div class="cover-eyebrow">BEIKA DETECTIVE ARCHIVE · EPISODE 037</div>
+    <div class="cover-eyebrow">BEIKA DETECTIVE ARCHIVE · INVESTIGASI PER-POS</div>
     <div class="cover-hero">
       <div class="cover-portrait" id="coverPortrait"></div>
     </div>
     <h1 class="cover-title">Kasus Sandi Invers</h1>
     <p class="cover-sub">
-      Permata <b>Inverse Sapphire</b> lenyap dari Museum Beika. Tiga tersangka, satu penyamar, dan tiga lapis sandi matematika menunggumu untuk dibongkar.
+      Lacak permata <b>Inverse Sapphire</b> secara <b>berurutan dari Pos ke Pos TKP</b>: pelajari catatan forensik, coba alat simulasi, dan pecahkan 4 bukti di tiap Pos untuk membuka TKP berikutnya!
     </p>
     <div class="cover-card-teaser">
       <svg viewBox="0 0 44 44" aria-hidden="true">
@@ -613,12 +601,14 @@ main.wrap{
         <polyline points="4,10 22,24 40,10" fill="none" stroke="#1a2947" stroke-width="1.8"/>
         <circle cx="22" cy="24" r="4.5" fill="#9e1b1b"/>
       </svg>
-      <p><b>Surat Panggilan ditemukan:</b> “Hanya penyelidik yang menguasai <i>Relasi, Fungsi Bijektif, Komposisi, dan Invers</i> yang sanggup membalik jejakku malam ini.”</p>
+      <p><b>Aturan Investigasi Per-Pos:</b> Tuntaskan <b>Pos 1 (Relasi)</b> &rarr; <b>Pos 2 (Fungsi)</b> &rarr; <b>Pos 3 (Komposisi &amp; Invers)</b> untuk menyingkirkan tersangka bersih dan menangkap Phantom X!</p>
     </div>
     <div class="cover-pills">
-      <span>35 · Relasi &amp; Penyajiannya</span>
-      <span>36 · Fungsi &amp; Jenisnya</span>
-      <span>37 · Komposisi &amp; Invers</span>
+      <span>Pos 0 · Kantor Mori</span>
+      <span>Pos 1 · Relasi (35)</span>
+      <span>Pos 2 · Fungsi (36)</span>
+      <span>Pos 3 · Komp &amp; Inv (37)</span>
+      <span>Pos 4–5 · Case Closed</span>
     </div>
     <div class="cover-form">
       <div class="fld">
@@ -631,10 +621,10 @@ main.wrap{
       </div>
     </div>
     <div class="cover-actions">
-      <button class="btn btn-navy" id="enterBtn" type="button" style="width:100%">Buka Berkas Kasus &rarr;</button>
-      <button class="btn-link" id="teacherStartBtn" type="button">Masuk Mode Tinjau Guru (buka seluruh bagian)</button>
+      <button class="btn btn-navy" id="enterBtn" type="button" style="width:100%">Buka Berkas Kasus (Pos 0) &rarr;</button>
+      <button class="btn-link" id="teacherStartBtn" type="button">Masuk Mode Tinjau Guru (buka kunci seluruh pos)</button>
     </div>
-    <div class="cover-foot">“Kebenaran hanya ada satu — setiap fungsi bijektif selalu menyisakan jalan pulang lewat inversnya.”</div>
+    <div class="cover-foot">“Kebenaran hanya ada satu — tuntaskan tiap Pos untuk membalik sandi pelaku!”</div>
   </div>
 </section>
 
@@ -650,11 +640,11 @@ main.wrap{
       </svg>
       <div>
         <div class="brand-t1">Kasus 037</div>
-        <div class="brand-t2" id="whoMini">Komposisi &amp; Invers</div>
+        <div class="brand-t2" id="whoMini">Investigasi Per-Pos</div>
       </div>
     </button>
 
-    <nav class="steps" id="stepNav" aria-label="Tahap Investigasi"></nav>
+    <nav class="steps" id="stepNav" aria-label="Navigasi Pos TKP"></nav>
 
     <div class="top-tools">
       <button class="tool-btn" id="teacherBtn" type="button" aria-pressed="false">Tinjau Guru</button>
@@ -663,61 +653,72 @@ main.wrap{
   </div>
 </header>
 
-<!-- ================= MAIN DOCUMENT ================= -->
+<!-- INTERACTIVE 6-POS TKP MAP -->
+<div class="trail-wrap">
+  <div class="trail-card" aria-label="Peta TKP Per-Pos">
+    <div class="trail-head">
+      <span class="trail-lbl">Peta Investigasi Per-Pos · Kota Beika</span>
+      <span class="trail-stat" id="trailStat">Segel Kasus: 0 / 3 · Bukti: 0 / 12</span>
+    </div>
+    <svg id="trailSvg" viewBox="0 0 820 74"></svg>
+  </div>
+</div>
+
+<!-- ================= 6 SEQUENTIAL POS SCREENS ================= -->
 <main class="wrap">
 
-  <!-- SCREEN 0: PENGARAHAN KASUS (TUJUAN PEMBELAJARAN) -->
-  <section class="screen" id="scr0">
+  <!-- POS 0: KANTOR MORI (TUJUAN PEMBELAJARAN) -->
+  <section class="screen" id="pos0">
     <div class="sheet">
-      <div class="kicker">Bagian I · Pengarahan Kasus</div>
-      <h1 class="page-h1">Tujuan Pembelajaran &amp; Profil Tersangka</h1>
-      <p class="lead">Pahami lima target investigasi berikut sesuai Silabus No. 35, 36, dan 37. Klik tiap baris untuk menandai target yang siap kamu kuasai.</p>
+      <div class="kicker">Pos 0 · Kantor Detektif Mori</div>
+      <h1 class="page-h1">Pengarahan Kasus &amp; Tujuan Pembelajaran</h1>
+      <p class="lead">Tandai lima target investigasi sesuai Silabus No. 35, 36, dan 37, lalu berangkat ke Pos 1 (Stasiun Beika).</p>
 
       <div class="manga-dialogue accent-navy">
         <div class="portrait-frame" id="pMegure"></div>
         <div class="md-body">
           <div class="md-speaker">Inspektur Megure · Kepolisian Tokyo</div>
-          <div class="md-text" id="dlgIntro">“Selamat datang, penyelidik! Permata Inverse Sapphire hilang saat lampu Museum Beika padam 30 detik. Ada tiga tersangka di lokasi — bantu Conan memeriksa catatan relasi, fungsi, dan sandi inversnya!”</div>
+          <div class="md-text">“Penyelidikan ini berjalan <b>per Pos TKP</b>! Di tiap Pos, pelajari materi dan alat simulasi forensiknya, lalu pecahkan 4 bukti untuk memeriksa alibi tersangka dan membuka kunci Pos berikutnya.”</div>
         </div>
       </div>
+
+      <div class="suspect-strip" id="suspectBar0"></div>
 
       <ul class="obj-list" id="objList"></ul>
 
       <div class="actions-bar">
         <span style="font-family:var(--mono);font-size:12px;color:var(--muted)" id="objCount">0 dari 5 ditandai</span>
-        <button class="btn btn-navy" type="button" data-go="1">Masuk Lab Forensik (Materi) &rarr;</button>
+        <button class="btn btn-navy" type="button" id="unlockPos1Btn">Buka Pos 1 · Stasiun Beika (Relasi) &rarr;</button>
       </div>
     </div>
   </section>
 
-  <!-- SCREEN 1: LAB FORENSIK (MATERI + 3 ALAT SIMULASI INTERAKTIF) -->
-  <section class="screen" id="scr1">
+  <!-- POS 1: STASIUN BEIKA (RELASI & 3 PENYAJIANNYA — SILABUS 35) -->
+  <section class="screen" id="pos1">
     <div class="sheet">
-      <div class="kicker">Bagian II · Lab Forensik Prof. Agasa</div>
-      <h1 class="page-h1">Catatan Materi &amp; Alat Simulasi</h1>
-      <p class="lead">Setiap bab dilengkapi 1 simulasi visual interaktif dan pembahasan contoh soal bertahap.</p>
+      <div class="kicker">Pos 1 dari 3 · Stasiun Beika (Silabus No. 35)</div>
+      <h1 class="page-h1">Relasi &amp; 3 Cara Menyajikannya</h1>
+      <p class="lead">Pelajari Relasi &amp; coba Papan Benang Merah, lalu pecahkan 4 bukti di Pos 1 untuk memverifikasi alibi <b>Tuan Kuroda</b> dan membuka <b>Pos 2</b>.</p>
 
-      <div class="manga-dialogue accent-navy" id="labDialogueBox">
-        <div class="portrait-frame" id="pAgasa"></div>
-        <div class="md-body">
-          <div class="md-speaker" id="labSpeaker">Prof. Agasa · Lab Forensik</div>
-          <div class="md-text" id="labSpeakText">“Coba mainkan alat simulasi di tiap bab! Dengan melihat langsung bagaimana panah relasi, batas domain, dan cermin invers y = x bekerja, soal serumit apa pun bakal terasa ringan.”</div>
+      <div class="pos-switch" role="tablist">
+        <button class="ps-btn active" type="button" data-ps="1-m">1. Materi &amp; Alat Pos 1</button>
+        <button class="ps-btn" type="button" data-ps="1-q">2. Deduksi Pos 1 <span class="ps-badge" id="p1Badge">0/4</span></button>
+      </div>
+
+      <div class="pos-pane active" id="pane-1-m">
+        <div class="manga-dialogue accent-navy">
+          <div class="portrait-frame" id="pAgasa1"></div>
+          <div class="md-body">
+            <div class="md-speaker">Prof. Agasa · Lab Pos 1</div>
+            <div class="md-text">“Coba tarik benang merah dari A ke B di Papan Relasi di bawah! Kamu langsung bisa melihat Diagram Panah, Pasangan Berurutan, Koordinat Kartesius, dan status fungsinya sekaligus.”</div>
+          </div>
         </div>
-      </div>
 
-      <div class="tab-bar" role="tablist">
-        <button class="tab-btn active" type="button" data-tab="0">Bab 1 · Relasi (35)</button>
-        <button class="tab-btn" type="button" data-tab="1">Bab 2 · Fungsi &amp; Jenisnya (36)</button>
-        <button class="tab-btn" type="button" data-tab="2">Bab 3 · Komposisi &amp; Invers (37)</button>
-      </div>
-
-      <!-- TAB 0: RELASI + SIMULASI 1 -->
-      <div class="tab-panel active" id="tab0">
         <div class="theory">
           <h3>Pengertian Relasi &amp; 3 Cara Menyajikannya</h3>
-          <p><b>Relasi</b> dari himpunan <b>A</b> ke himpunan <b>B</b> adalah aturan yang memasangkan anggota himpunan A dengan anggota himpunan B.</p>
+          <p><b>Relasi</b> dari himpunan <b>A</b> ke himpunan <b>B</b> adalah aturan yang memasangkan anggota A dengan anggota B.</p>
           <ul>
-            <li><b>Diagram Panah:</b> Menghubungkan titik di himpunan asal (A) ke himpunan kawan (B) dengan anak panah.</li>
+            <li><b>Diagram Panah:</b> Menggunakan anak panah dari himpunan asal (A) ke himpunan kawan (B).</li>
             <li><b>Himpunan Pasangan Berurutan:</b> Ditulis berurutan <code>{(x₁, y₁), (x₂, y₂), ...}</code>.</li>
             <li><b>Diagram Koordinat Kartesius:</b> Anggota A pada sumbu mendatar (X) dan anggota B pada sumbu tegak (Y) berupa titik-titik koordinat.</li>
           </ul>
@@ -725,7 +726,7 @@ main.wrap{
 
         <div class="tool-card">
           <div class="tool-head">
-            <div class="tool-title">Alat 1 · Papan Relasi &amp; Detektor Fungsi</div>
+            <div class="tool-title">Alat Pos 1 · Papan Benang Merah Relasi &amp; Detektor Fungsi</div>
             <span style="font-size:12px;color:var(--muted)">Klik 1 titik di A lalu 1 titik di B untuk pasang/lepas benang</span>
           </div>
           <div class="preset-bar">
@@ -752,14 +753,44 @@ main.wrap{
         </div>
 
         <div class="ex-box">
-          <h4>Contoh Bab 1: A = {2, 3, 4} ke B = {4, 6, 9} dengan relasi “faktor dari”</h4>
+          <h4>Contoh Pos 1: A = {2, 3, 4} ke B = {4, 6, 9} dengan relasi “faktor dari”</h4>
           <ol class="ex-steps" id="ex0"></ol>
           <button class="btn btn-outline btn-sm" type="button" id="exBtn0">Tampilkan Langkah Berikutnya</button>
         </div>
+
+        <div class="actions-bar">
+          <button class="btn btn-outline" type="button" data-go="0">&larr; Kembali ke Pos 0</button>
+          <button class="btn btn-navy" type="button" data-ps="1-q">Kerjakan 4 Bukti Pos 1 &rarr;</button>
+        </div>
       </div>
 
-      <!-- TAB 1: FUNGSI + SIMULASI 2 (DOMAIN TESTER!) -->
-      <div class="tab-panel" id="tab1">
+      <div class="pos-pane" id="pane-1-q">
+        <div id="quizBox1"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POS 2: MUSEUM BEIKA (FUNGSI, DOMAIN, KODOMAIN & JENIS FUNGSI — SILABUS 36) -->
+  <section class="screen" id="pos2">
+    <div class="sheet">
+      <div class="kicker">Pos 2 dari 3 · Museum Beika (Silabus No. 36)</div>
+      <h1 class="page-h1">Fungsi, Domain, Kodomain &amp; Jenis-Jenis Fungsi</h1>
+      <p class="lead">Pelajari syarat Fungsi, Domain Alami, dan Jenis Fungsi, lalu pecahkan 4 bukti di Pos 2 untuk memeriksa alibi <b>Nona Shiraishi</b> dan membuka <b>Pos 3</b>.</p>
+
+      <div class="pos-switch" role="tablist">
+        <button class="ps-btn active" type="button" data-ps="2-m">1. Materi &amp; Alat Pos 2</button>
+        <button class="ps-btn" type="button" data-ps="2-q">2. Deduksi Pos 2 <span class="ps-badge" id="p2Badge">0/4</span></button>
+      </div>
+
+      <div class="pos-pane active" id="pane-2-m">
+        <div class="manga-dialogue accent-navy">
+          <div class="portrait-frame" id="pConan2"></div>
+          <div class="md-body">
+            <div class="md-speaker">Conan Edogawa · Investigasi Pos 2</div>
+            <div class="md-text">“Ingat aturan alibi: satu orang tidak mungkin di dua tempat sekaligus — itulah syarat <b>Fungsi</b>! Dan hanya fungsi <b>Bijektif</b> yang bisa dibalik lewat invers!”</div>
+          </div>
+        </div>
+
         <div class="theory">
           <h3>Fungsi, Domain, Kodomain, dan Range</h3>
           <p><b>Fungsi</b> <i>f</i>: A &rarr; B adalah relasi khusus ketika <b>setiap anggota A tepat memiliki satu pasangan di B</b> (tidak boleh kosong dan tidak boleh bercabang).</p>
@@ -814,7 +845,7 @@ main.wrap{
 
         <div class="tool-card">
           <div class="tool-head">
-            <div class="tool-title">Alat 2 · Radar Domain Alami (Pecahan &amp; Akar)</div>
+            <div class="tool-title">Alat Pos 2 · Radar Domain Alami (Pecahan &amp; Akar)</div>
             <div style="display:flex;gap:6px">
               <button class="chip-btn active" type="button" id="domModeFrac">Pecahan: 1 / (x − k)</button>
               <button class="chip-btn" type="button" id="domModeRoot">Akar: √(x − k)</button>
@@ -831,23 +862,53 @@ main.wrap{
             </div>
           </div>
           <div class="svg-box">
-            <div class="svg-cap" id="domGraphCap">GRAFIK f(x) = 1 / (x − 2) · GARIS MERAH = BATAS TERLARANG</div>
+            <div class="svg-cap" id="domGraphCap">GRAFIK f(x) = 1 / (x − 2) · GARIS MERAH = ASIMTOT x = 2</div>
             <svg id="domSvg" viewBox="0 0 560 200"></svg>
           </div>
         </div>
 
         <div class="ex-box">
-          <h4>Contoh Bab 2: Domain alami f(x) = (2x + 5)/(3x − 12) dan Range f(x) = x² + 1 untuk A = {−1, 0, 2}</h4>
+          <h4>Contoh Pos 2: Domain alami f(x) = (2x + 5)/(3x − 12) dan Range f(x) = x² + 1 untuk A = {−1, 0, 2}</h4>
           <ol class="ex-steps" id="ex1"></ol>
           <button class="btn btn-outline btn-sm" type="button" id="exBtn1">Tampilkan Langkah Berikutnya</button>
         </div>
+
+        <div class="actions-bar">
+          <button class="btn btn-outline" type="button" data-go="1">&larr; Kembali ke Pos 1</button>
+          <button class="btn btn-navy" type="button" data-ps="2-q">Kerjakan 4 Bukti Pos 2 &rarr;</button>
+        </div>
       </div>
 
-      <!-- TAB 2: KOMPOSISI & INVERS + SIMULASI 3 (MESIN SANDI + CERMIN y = x!) -->
-      <div class="tab-panel" id="tab2">
+      <div class="pos-pane" id="pane-2-q">
+        <div id="quizBox2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POS 3: MENARA JAM (FUNGSI KOMPOSISI & FUNGSI INVERS — SILABUS 37) -->
+  <section class="screen" id="pos3">
+    <div class="sheet">
+      <div class="kicker">Pos 3 dari 3 · Menara Jam Beika (Silabus No. 37)</div>
+      <h1 class="page-h1">Fungsi Komposisi &amp; Fungsi Invers</h1>
+      <p class="lead">Pelajari Komposisi &amp; Cermin Invers y = x, lalu pecahkan 4 bukti penentu di Pos 3 untuk membongkar penyamaran <b>Pak Akamatsu (Phantom X)</b> dan membuka <b>Pos 4</b>.</p>
+
+      <div class="pos-switch" role="tablist">
+        <button class="ps-btn active" type="button" data-ps="3-m">1. Materi &amp; Alat Pos 3</button>
+        <button class="ps-btn" type="button" data-ps="3-q">2. Deduksi Final Pos 3 <span class="ps-badge" id="p3Badge">0/4</span></button>
+      </div>
+
+      <div class="pos-pane active" id="pane-3-m">
+        <div class="manga-dialogue accent-red">
+          <div class="portrait-frame" id="pKid3"></div>
+          <div class="md-body">
+            <div class="md-speaker">Phantom X · Tantangan Pos 3</div>
+            <div class="md-text">“Heh... lihat cermin y = x pada grafik di bawah. Fungsi invers adalah bayangan cermin sempurna dari fungsi aslinya. Sanggupkah kau membalik sandi komposisiku?”</div>
+          </div>
+        </div>
+
         <div class="theory">
           <h3>Fungsi Komposisi &amp; Fungsi Invers</h3>
-          <p><b>Fungsi Komposisi</b> menggabungkan dua mesin sandi berurutan: <b>(f ∘ g)(x) = f(g(x))</b> — jalankan <i>g(x)</i> dulu dari dalam, lalu masukkan hasilnya ke <i>f</i>. Secara geometri, grafik invers <b>f⁻¹(x)</b> adalah pencerminan grafik <b>f(x)</b> terhadap garis <b>y = x</b>.</p>
+          <p><b>Fungsi Komposisi</b> menggabungkan dua fungsi berurutan: <b>(f ∘ g)(x) = f(g(x))</b> — jalankan <i>g(x)</i> dulu dari dalam, lalu masukkan hasilnya ke <i>f</i>. Grafik <b>f⁻¹(x)</b> adalah cerminan grafik <b>f(x)</b> terhadap garis <b>y = x</b>.</p>
           <div class="formula-box">
             <b>Komposisi:</b> (f ∘ g)(x) = f(g(x)) · umumnya (f ∘ g)(x) ≠ (g ∘ f)(x)<br>
             <b>Invers Linear:</b> f(x) = ax + b &rarr; f⁻¹(x) = (x − b) / a<br>
@@ -858,7 +919,7 @@ main.wrap{
 
         <div class="tool-card">
           <div class="tool-head">
-            <div class="tool-title">Alat 3 · Mesin Sandi Komposisi &amp; Cermin Invers (y = x)</div>
+            <div class="tool-title">Alat Pos 3 · Mesin Sandi Komposisi &amp; Cermin Invers (y = x)</div>
             <button class="btn btn-outline btn-sm" type="button" id="invToggleBtn">Balikkan Arah (Invers): Off</button>
           </div>
           <div class="slider-row">
@@ -877,51 +938,41 @@ main.wrap{
         </div>
 
         <div class="ex-box">
-          <h4>Contoh Bab 3: Diketahui f(x) = (2x + 3)/(x − 4) dan g(x) = x + 1. Cari f⁻¹(x) dan (f ∘ g)(5)</h4>
+          <h4>Contoh Pos 3: Diketahui f(x) = (2x + 3)/(x − 4) dan g(x) = x + 1. Cari f⁻¹(x) dan (f ∘ g)(5)</h4>
           <ol class="ex-steps" id="ex2"></ol>
           <button class="btn btn-outline btn-sm" type="button" id="exBtn2">Tampilkan Langkah Berikutnya</button>
         </div>
-      </div>
 
-      <div class="actions-bar">
-        <button class="btn btn-outline" type="button" id="tabPrevBtn">&larr; Bab Sebelumnya</button>
-        <button class="btn btn-navy" type="button" id="tabNextBtn">Bab Berikutnya &rarr;</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- SCREEN 2: DEDUCTION QUIZ (12 SOAL + SUSPECT TRACKER + SCRATCHPAD) -->
-  <section class="screen" id="scr2">
-    <div class="sheet">
-      <div class="suspect-strip" aria-label="Status Tersangka Kasus">
-        <div class="ss-head">
-          <div class="ss-title">Papan Tersangka Museum Beika</div>
-          <span style="font-family:var(--mono);font-size:11px;color:var(--muted)" id="sealCountLabel">0 / 3 Babak Terbuka</span>
+        <div class="actions-bar">
+          <button class="btn btn-outline" type="button" data-go="2">&larr; Kembali ke Pos 2</button>
+          <button class="btn btn-navy" type="button" data-ps="3-q">Kerjakan 4 Bukti Pos 3 &rarr;</button>
         </div>
-        <div class="ss-grid" id="suspectGrid"></div>
       </div>
-      <div id="quizSheet"></div>
+
+      <div class="pos-pane" id="pane-3-q">
+        <div id="quizBox3"></div>
+      </div>
     </div>
   </section>
 
-  <!-- SCREEN 3: REFLEKSI -->
-  <section class="screen" id="scr3">
+  <!-- POS 4: REFLEKSI -->
+  <section class="screen" id="pos4">
     <div class="sheet">
-      <div class="kicker">Bagian IV · Catatan Penutup</div>
+      <div class="kicker">Pos 4 · Catatan Penutup</div>
       <h1 class="page-h1">Refleksi Pembelajaran</h1>
       <div class="manga-dialogue accent-navy">
         <div class="portrait-frame" id="pRan"></div>
         <div class="md-body">
           <div class="md-speaker">Ran Mouri · Kantor Detektif Mori</div>
-          <div class="md-text">“Kerja bagus! Sebelum berkas kasus ini resmi dicap <b>CASE CLOSED</b> dan Kartu Detektifmu dicetak, tulis dulu refleksi singkat belajarmu hari ini ya.”</div>
+          <div class="md-text">“Hebat! Ketiga Pos TKP sudah kamu tuntaskan. Tulis refleksi singkat belajarmu untuk membuka <b>Pos 5 — Laporan CASE CLOSED &amp; Kartu Detektif PNG</b>!”</div>
         </div>
       </div>
       <form id="refForm"></form>
     </div>
   </section>
 
-  <!-- SCREEN 4: CASE CLOSED & CERTIFICATE -->
-  <section class="screen" id="scr4">
+  <!-- POS 5: CASE CLOSED & CERTIFICATE -->
+  <section class="screen" id="pos5">
     <div class="sheet" id="resultSheet"></div>
   </section>
 
@@ -992,7 +1043,6 @@ function svgPortrait(who, expr){
       '<path d="M35 49 Q42 52 47 47" fill="none" stroke="#191b22" stroke-width="1.6" stroke-linecap="round"/>'+
     '</svg>';
   }
-  // ran
   return '<svg viewBox="0 0 80 80" width="100%" height="100%" aria-hidden="true">'+
     '<rect width="80" height="80" fill="#eae2d1"/>'+
     '<path d="M18 32 L14 78 L66 78 L62 32 C60 12, 20 12, 18 32 Z" fill="#232533"/>'+
@@ -1004,8 +1054,42 @@ function svgPortrait(who, expr){
   '</svg>';
 }
 
-/* ================= CONTENT DATA ================= */
-const STEP_NAMES = ['Tujuan', 'Lab Materi', 'Deduksi', 'Refleksi', 'Laporan'];
+/* ================= POS DEFINITIONS & CONTENT ================= */
+const POS_META = [
+  {code:'Pos 0', short:'Mori',      title:'Pos 0 · Kantor Mori'},
+  {code:'Pos 1', short:'Relasi',    title:'Pos 1 · Stasiun Beika (Relasi)'},
+  {code:'Pos 2', short:'Fungsi',    title:'Pos 2 · Museum Beika (Fungsi)'},
+  {code:'Pos 3', short:'Invers',    title:'Pos 3 · Menara Jam (Komp & Invers)'},
+  {code:'Pos 4', short:'Refleksi',  title:'Pos 4 · Refleksi'},
+  {code:'Pos 5', short:'Closed',    title:'Pos 5 · Laporan Case Closed'}
+];
+
+const SUSPECTS = [
+  {init:'K', name:'Tuan Kuroda', role:'TKP Pos 1 · Stasiun', pos:1},
+  {init:'S', name:'Nona Shiraishi', role:'TKP Pos 2 · Museum', pos:2},
+  {init:'A', name:'Pak Akamatsu', role:'TKP Pos 3 · Menara Jam', pos:3}
+];
+
+const KID_UNLOCKS = [
+  {
+    kicker:'POS 1 TUNTAS · ALIBI KURODA TERVERIFIKASI',
+    title:'Pos 2 (Museum Beika) Terbuka!',
+    msg:'“Menarik sekali... kamu berhasil membaca diagram panah dan koordinat Kartesius di Pos 1. Tuan Kuroda bersih! Sekarang pintu Pos 2 (Museum Beika) terbuka — buktikan apakah kamu paham Fungsi & Domain!”',
+    nextPos:2, nextLabel:'Masuk Pos 2 · Museum Beika →'
+  },
+  {
+    kicker:'POS 2 TUNTAS · ALIBI SHIRAISHI TERVERIFIKASI',
+    title:'Pos 3 (Menara Jam) Terbuka!',
+    msg:'“Cerdas! Pemetaan bijektif membuktikan Nona Shiraishi bersih. Kini pintu Pos 3 (Menara Jam) terbuka — tinggal sandi Komposisi & Invers yang memisahkanmu dari permata Inverse Sapphire!”',
+    nextPos:3, nextLabel:'Masuk Pos 3 · Menara Jam →'
+  },
+  {
+    kicker:'POS 3 TUNTAS · PENYAMAR TERBONGKAR!',
+    title:'Phantom X Tertangkap — Pos 4 Terbuka!',
+    msg:'“Agh... kau membalik (f ∘ g)⁻¹(11) = 2 dan membongkar penyamaranku sebagai Pak Akamatsu! Permata Inverse Sapphire kukembalikan. Lanjutkan ke Pos 4 (Refleksi) untuk menyegel berkas kasus!”',
+    nextPos:4, nextLabel:'Lanjut ke Pos 4 · Refleksi →'
+  }
+];
 
 const OBJECTIVES = [
   'Memahami pengertian relasi serta menyajikannya lewat diagram panah, himpunan pasangan berurutan, dan diagram koordinat Kartesius.',
@@ -1034,29 +1118,11 @@ const EXAMPLES = [
   ]
 ];
 
-const SUSPECTS = [
-  {init:'K', name:'Tuan Kuroda', role:'Kurator Museum', bab:0},
-  {init:'S', name:'Nona Shiraishi', role:'Teknisi Keamanan', bab:1},
-  {init:'A', name:'Pak Akamatsu', role:'Penjaga Menara Jam', bab:2}
-];
-
-const KID_NOTES = [
-  {
-    kicker:'SEGEL I TERBUKA · ALIBI KURODA TERVERIFIKASI',
-    title:'Satu Tersangka Tersingkir!',
-    msg:'“Menarik sekali... kamu berhasil membaca diagram panah dan koordinat Kartesiusku. Tuan Kuroda memang bukan penyamaranku. Sekarang coba periksa validitas fungsi dan domain di Ruang Museum!”'
-  },
-  {
-    kicker:'SEGEL II TERBUKA · ALIBI SHIRAISHI TERVERIFIKASI',
-    title:'Tinggal Satu Langkah Lagi!',
-    msg:'“Cerdas! Pemetaan bijektif membuktikan Nona Shiraishi bersih. Kini hanya tersisa sandi komposisi dan invers di Menara Jam. Kalau kau sanggup membalik (f ∘ g)⁻¹, permata itu kembali padamu!”'
-  }
-];
-
-// 12 VERIFIED QUESTIONS (4 per Silabus No. 35, 36, 37)
+// 12 VERIFIED QUESTIONS (4 per Pos: Pos 1 = 0..3, Pos 2 = 4..7, Pos 3 = 8..11)
 const Q = [
+  // POS 1 (Relasi — Silabus 35)
   {
-    bab:0, tag:'Babak 1 · Relasi & Pasangan Berurutan',
+    pos:1, tag:'Pos 1 · Relasi & Pasangan Berurutan',
     premise:'Di loker Stasiun Beika ditemukan daftar kunci A = {2, 3, 4} yang terhubung ke kotak B = {4, 6, 8, 9} dengan aturan “faktor dari”.',
     q:'Manakah himpunan pasangan berurutan yang tepat untuk relasi “faktor dari” dari A = {2, 3, 4} ke B = {4, 6, 8, 9}?',
     o:[
@@ -1071,16 +1137,16 @@ const Q = [
     e:'2 membagi habis 4, 6, 8 → (2,4), (2,6), (2,8). 3 membagi habis 6, 9 → (3,6), (3,9). 4 membagi habis 4, 8 → (4,4), (4,8).'
   },
   {
-    bab:0, tag:'Babak 1 · Membaca Aturan Relasi',
-    premise:'Catatan meja Kafe Poirot menyimpan kode pasangan milik Tuan Kuroda: R = {(1, 3), (2, 5), (3, 7), (4, 9)}.',
+    pos:1, tag:'Pos 1 · Membaca Aturan Relasi',
+    premise:'Catatan Kafe Poirot dekat Stasiun Beika menyimpan kode milik Tuan Kuroda: R = {(1, 3), (2, 5), (3, 7), (4, 9)}.',
     q:'Aturan relasi yang tepat dari x ke y pada R = {(1, 3), (2, 5), (3, 7), (4, 9)} adalah ...',
     o:['y = x + 2','y = 2x + 1','y = 3x','y = 2x − 1','y = x² + 2'],
     a:1,
     hint:'Uji x = 1, 2, 3, 4 ke setiap pilihan. Setiap x bertambah 1, nilai y bertambah 2.',
-    e:'Untuk x=1 → 2(1)+1=3; x=2 → 2(2)+1=5; x=3 → 2(3)+1=7; x=4 → 2(4)+1=9. Maka aturan relasinya y = 2x + 1.'
+    e:'Untuk x=1 → 2(1)+1=3; x=2 → 5; x=3 → 7; x=4 → 9. Maka aturan relasinya y = 2x + 1.'
   },
   {
-    bab:0, tag:'Babak 1 · Diagram Panah',
+    pos:1, tag:'Pos 1 · Diagram Panah',
     premise:'Inspektur Megure menarik diagram panah dari P = {4, 9, 16} ke Q = {2, 3, 4, 5} dengan aturan “kuadrat dari”.',
     q:'Pasangan berurutan yang ditunjukkan anak panah dari P ke Q untuk relasi “kuadrat dari” adalah ...',
     o:[
@@ -1095,17 +1161,19 @@ const Q = [
     e:'4 kuadrat dari 2 → (4,2); 9 kuadrat dari 3 → (9,3); 16 kuadrat dari 4 → (16,4). Anggota 5 di Q tidak punya pasangan.'
   },
   {
-    bab:0, tag:'Babak 1 · Koordinat Kartesius',
-    premise:'Radar Kacamata Pelacak menandai empat titik koordinat Kartesius: (1, 4), (2, 4), (3, 6), dan (4, 8).',
+    pos:1, tag:'Pos 1 · Koordinat Kartesius',
+    premise:'Radar Kacamata Pelacak menandai empat titik koordinat Kartesius di peta Stasiun: (1, 4), (2, 4), (3, 6), dan (4, 8).',
     q:'Jika sumbu X adalah himpunan asal dan sumbu Y himpunan kawan, daerah hasil (range) dari relasi tersebut adalah ...',
     o:['{1, 2, 3, 4}','{4, 6, 8}','{1, 4, 6, 8}','{2, 4, 6, 8}','{4, 4, 6, 8}'],
     a:1,
     hint:'Range adalah kumpulan seluruh nilai Y yang muncul, tanpa mengulang angka yang sama.',
     e:'Nilai ordinat (Y) yang muncul adalah 4, 4, 6, dan 8. Dalam himpunan, angka 4 ditulis sekali sehingga Range = {4, 6, 8}.'
   },
+
+  // POS 2 (Fungsi — Silabus 36)
   {
-    bab:1, tag:'Babak 2 · Syarat Fungsi',
-    premise:'Setiap tersangka di A = {1, 2, 3} hanya bisa berada di tepat satu lokasi alibi di B = {a, b, c} pada menit kejadian.',
+    pos:2, tag:'Pos 2 · Syarat Fungsi',
+    premise:'Setiap tersangka di A = {1, 2, 3} hanya bisa berada di tepat satu lokasi alibi di B = {a, b, c} pada menit kejadian di Museum.',
     q:'Manakah himpunan pasangan berurutan berikut yang merupakan FUNGSI dari A = {1, 2, 3} ke B = {a, b, c}?',
     o:[
       '{(1,a), (1,b), (2,c), (3,a)}',
@@ -1119,7 +1187,7 @@ const Q = [
     e:'Pada {(1,b), (2,b), (3,c)}, setiap anggota domain A (1, 2, 3) tepat punya satu pasangan di B (tidak kosong dan tidak bercabang).'
   },
   {
-    bab:1, tag:'Babak 2 · Domain Alami Fungsi',
+    pos:2, tag:'Pos 2 · Domain Alami Fungsi',
     premise:'Kunci laser ruang pameran Museum Beika menggunakan persamaan f(x) = (3x + 1) / (2x − 6).',
     q:'Daerah asal (domain) alami fungsi f(x) = (3x + 1) / (2x − 6) pada bilangan real adalah ...',
     o:[
@@ -1134,7 +1202,7 @@ const Q = [
     e:'Syarat penyebut ≠ 0: 2x − 6 ≠ 0 ⇒ 2x ≠ 6 ⇒ x ≠ 3. Jadi domain alaminya {x ∈ ℝ | x ≠ 3}.'
   },
   {
-    bab:1, tag:'Babak 2 · Kodomain & Range',
+    pos:2, tag:'Pos 2 · Kodomain & Range',
     premise:'Nona Shiraishi memetakan kode waktu A = {−1, 0, 1, 2} ke kodomain B = {0, 1, 2, 3, 4, 5} memakai rumus f(x) = x² + 1.',
     q:'Daerah hasil (range) fungsi f(x) = x² + 1 untuk domain A = {−1, 0, 1, 2} adalah ...',
     o:['{1, 2, 5}','{0, 1, 2, 5}','{1, 2, 3, 5}','{−1, 0, 1, 2}','{0, 1, 2, 3, 4, 5}'],
@@ -1143,7 +1211,7 @@ const Q = [
     e:'f(−1) = 2; f(0) = 1; f(1) = 2; f(2) = 5. Jadi daerah hasil (range) adalah {1, 2, 5}.'
   },
   {
-    bab:1, tag:'Babak 2 · Jenis-Jenis Fungsi',
+    pos:2, tag:'Pos 2 · Jenis-Jenis Fungsi',
     premise:'Tiga sidik jari A = {1, 2, 3} dipetakan ke tiga brankas B = {p, q, r} dengan hasil f = {(1, q), (2, r), (3, p)}.',
     q:'Berdasarkan pemetaan f = {(1, q), (2, r), (3, p)} dari A = {1, 2, 3} ke B = {p, q, r}, jenis fungsi f tersebut adalah ...',
     o:[
@@ -1157,8 +1225,10 @@ const Q = [
     hint:'Cek apakah semua target di B berbeda (Injektif) DAN seluruh anggota B terpakai habis (Surjektif).',
     e:'Semua anggota A menuju target berbeda di B (Injektif) sekaligus seluruh anggota B ({p, q, r}) terpasangkan (Surjektif). Maka f adalah Fungsi Bijektif.'
   },
+
+  // POS 3 (Komposisi & Invers — Silabus 37)
   {
-    bab:2, tag:'Babak 3 · Nilai Fungsi Komposisi',
+    pos:3, tag:'Pos 3 · Nilai Fungsi Komposisi',
     premise:'Pesan di Menara Jam melewati dua mesin sandi: masuk g(x) = x² + 1 lebih dulu, lalu hasilnya masuk f(x) = 3x − 2.',
     q:'Diketahui f(x) = 3x − 2 dan g(x) = x² + 1. Nilai dari (f ∘ g)(2) adalah ...',
     o:['9','11','13','15','17'],
@@ -1167,7 +1237,7 @@ const Q = [
     e:'g(2) = 2² + 1 = 5. Kemudian f(g(2)) = f(5) = 3(5) − 2 = 13. (Angka 17 adalah nilai (g ∘ f)(2).)'
   },
   {
-    bab:2, tag:'Babak 3 · Rumus Fungsi Komposisi',
+    pos:3, tag:'Pos 3 · Rumus Fungsi Komposisi',
     premise:'Brankas ruang kontrol menggabungkan kunci f(x) = 2x + 3 ke dalam mesin g(x) = 4x − 5 sebagai (g ∘ f)(x).',
     q:'Jika f(x) = 2x + 3 dan g(x) = 4x − 5, maka rumus fungsi komposisi (g ∘ f)(x) adalah ...',
     o:['8x − 7','8x + 7','8x + 17','6x − 2','8x − 2'],
@@ -1176,7 +1246,7 @@ const Q = [
     e:'(g ∘ f)(x) = g(2x + 3) = 4(2x + 3) − 5 = 8x + 12 − 5 = 8x + 7.'
   },
   {
-    bab:2, tag:'Babak 3 · Fungsi Invers Pecahan',
+    pos:3, tag:'Pos 3 · Fungsi Invers Pecahan',
     premise:'Conan perlu membalik kode brankas utama f(x) = (2x + 3) / (x − 4), x ≠ 4 agar menemukan angka aslinya.',
     q:'Fungsi invers f⁻¹(x) dari f(x) = (2x + 3) / (x − 4), x ≠ 4 adalah ...',
     o:[
@@ -1191,7 +1261,7 @@ const Q = [
     e:'Dengan a = 2, b = 3, c = 1, d = −4: f⁻¹(x) = (−(−4)x + 3) / (x − 2) = (4x + 3) / (x − 2), x ≠ 2.'
   },
   {
-    bab:2, tag:'Babak 3 · Deduksi Final (Invers Komposisi)',
+    pos:3, tag:'Pos 3 · Deduksi Final (Invers Komposisi)',
     premise:'MOMEN PENENTU! Pelaku yang menyamar sebagai Pak Akamatsu menyembunyikan permata di kamar x melalui f(x) = 2x − 1 dan g(x) = x + 4 hingga keluar angka 11.',
     q:'Diketahui f(x) = 2x − 1 dan g(x) = x + 4. Nilai dari (f ∘ g)⁻¹(11) adalah ...',
     o:['1','2','3','4','6'],
@@ -1202,18 +1272,17 @@ const Q = [
 ];
 
 const REF_QS = [
-  {t:'Seberapa paham kamu tentang pengertian Relasi dan 3 cara menyajikannya?', lo:'Belum paham', hi:'Sangat paham'},
-  {t:'Bagian materi mana yang paling mudah kamu pahami?', part:true, lo:'Agak mudah', hi:'Sangat mudah'},
-  {t:'Bagian materi mana yang masih terasa menantang?', part:true, lo:'Sangat sulit', hi:'Hampir paham'},
+  {t:'Seberapa paham kamu materi Pos 1 (Relasi & 3 Cara Menyajikannya)?', lo:'Belum paham', hi:'Sangat paham'},
+  {t:'Pos TKP mana yang paling mudah kamu tuntaskan?', part:true, lo:'Agak mudah', hi:'Sangat mudah'},
+  {t:'Pos TKP mana yang paling menantang buatmu?', part:true, lo:'Sangat sulit', hi:'Hampir paham'},
   {t:'Seberapa mampu kamu menghitung fungsi komposisi (f ∘ g)(x) dan (g ∘ f)(x)?', lo:'Belum mampu', hi:'Sangat mampu'},
   {t:'Seberapa percaya diri kamu menyelesaikan soal fungsi invers f⁻¹(x)?', lo:'Kurang yakin', hi:'Sangat yakin'}
 ];
 const REF_PARTS = [
-  'Bab 1: Relasi (Diagram Panah, Pasangan Berurutan, Kartesius)',
-  'Bab 2: Fungsi, Domain, Kodomain, dan Range',
-  'Bab 2: Jenis Fungsi (Injektif, Surjektif, Bijektif)',
-  'Bab 3: Fungsi Komposisi (f ∘ g)(x)',
-  'Bab 3: Fungsi Invers & Invers Komposisi'
+  'Pos 1: Relasi (Diagram Panah, Pasangan Berurutan, Kartesius)',
+  'Pos 2: Fungsi, Domain, Kodomain, Range & Jenis Fungsi',
+  'Pos 3: Fungsi Komposisi (f ∘ g)(x)',
+  'Pos 3: Fungsi Invers & Invers Komposisi'
 ];
 
 /* ================= STATE ================= */
@@ -1221,31 +1290,31 @@ const state = {
   name: 'Peserta Didik',
   kelas: 'XII',
   cur: 0,
-  tab: 0,
   teacher: false,
+  pos0Cleared: false,
   obj: [false,false,false,false,false],
   ex: [1,1,1],
   relEdges: new Set(['1-a','2-b','3-c']),
   relSel: null,
-  domMode: 'frac', // 'frac' | 'root'
+  domMode: 'frac',
   invMode: false,
-  qi: 0,
-  answers: [],
-  hintShown: false,
+  posPane: {1:'m', 2:'m', 3:'m'},
+  posQi:   {1:0,   2:0,   3:0},
+  answers: {},
+  hintShown: {},
   scratchOpen: false,
   scratchColor: '#1a2947',
   scratchStrokes: [],
-  kidSeen: [false, false],
-  quizDone: false,
+  kidSeen: [false,false,false],
   reflectDone: false,
   scales: {},
   parts: {},
   notes: {t1:'', t3:''}
 };
 
-/* ================= SMOOTH DETECTIVE JAZZ-NOIR AUDIO ================= */
+/* ================= SMOOTH DETECTIVE JAZZ AUDIO ================= */
 let ac=null, bgmGain=null, sfxGain=null, bgmInt=null, bgmOn=false, beat=0;
-const BASS = [38,41,43,45, 36,40,43,41, 34,38,41,43, 33,37,40,41]; // D-minor noir bass
+const BASS = [38,41,43,45, 36,40,43,41, 34,38,41,43, 33,37,40,41];
 const CHORDS = [[50,53,57,60],[48,52,55,58],[46,50,53,57],[45,49,52,55]];
 const LEAD = [69,0,72,74, 72,0,69,67, 65,0,69,72, 69,0,64,0];
 const m2f = m => 440 * Math.pow(2, (m - 69) / 12);
@@ -1302,9 +1371,7 @@ function toggleBgm(){
       const tick = () => {
         if(!bgmOn || ac.state !== 'running') return;
         playOsc(m2f(BASS[beat % BASS.length]), 0.01, 0.42, 'triangle', 0.17, bgmGain);
-        if(beat % 4 === 0){
-          CHORDS[Math.floor(beat/4) % CHORDS.length].forEach(m => playOsc(m2f(m), 0.02, 1.4, 'sine', 0.045, bgmGain));
-        }
+        if(beat % 4 === 0) CHORDS[Math.floor(beat/4) % CHORDS.length].forEach(m => playOsc(m2f(m), 0.02, 1.4, 'sine', 0.045, bgmGain));
         const ld = LEAD[beat % LEAD.length];
         if(ld) playOsc(m2f(ld), 0.04, 0.32, 'sine', 0.045, bgmGain);
         if(beat % 2 === 1) playBrush(0.02, 0.04);
@@ -1328,10 +1395,39 @@ document.addEventListener('visibilitychange', () => {
   else if(bgmOn) ac.resume();
 });
 
-/* ================= HELPERS & NAVIGATION ================= */
+/* ================= SEQUENTIAL POS LOCKING LOGIC ================= */
+function posQIndices(posNum){ const s = (posNum - 1) * 4; return [s, s+1, s+2, s+3]; }
+function posSolvedCount(posNum){ return posQIndices(posNum).filter(i => state.answers[i]).length; }
+function posCleared(posNum){
+  if(posNum === 0) return state.pos0Cleared;
+  if(posNum >= 1 && posNum <= 3) return posSolvedCount(posNum) === 4;
+  if(posNum === 4) return state.reflectDone;
+  return false;
+}
+function canGoPos(p){
+  if(p < 0 || p > 5) return false;
+  if(state.teacher) return true;
+  if(p === 0) return true;
+  if(p === 1) return state.pos0Cleared;
+  if(p === 2) return posCleared(1);
+  if(p === 3) return posCleared(2);
+  if(p === 4) return posCleared(3);
+  if(p === 5) return state.reflectDone;
+  return false;
+}
+function lockedReason(p){
+  if(p === 1) return 'Selesaikan pengarahan di Pos 0 (Kantor Mori) dulu.';
+  if(p === 2) return 'Pos 2 terkunci! Pecahkan 4 bukti di Pos 1 (Stasiun Beika) terlebih dahulu.';
+  if(p === 3) return 'Pos 3 terkunci! Pecahkan 4 bukti di Pos 2 (Museum Beika) terlebih dahulu.';
+  if(p === 4) return 'Pos 4 terkunci! Pecahkan 4 bukti di Pos 3 (Menara Jam) terlebih dahulu.';
+  if(p === 5) return 'Laporan Case Closed terkunci! Isi Refleksi di Pos 4 dulu.';
+  return 'Pos belum terbuka.';
+}
+
+/* ================= 6-POS MAP, KEYHOLE WIPE & NAVIGATION ================= */
 function toast(msg){
   const el = $('#toast'); el.textContent = msg; el.classList.add('show');
-  clearTimeout(toast._t); toast._t = setTimeout(()=>el.classList.remove('show'), 2300);
+  clearTimeout(toast._t); toast._t = setTimeout(()=>el.classList.remove('show'), 2500);
 }
 function keyholeWipe(cb){
   const w = $('#keyholeWipe');
@@ -1339,59 +1435,146 @@ function keyholeWipe(cb){
   setTimeout(()=>{ w.classList.add('open'); if(cb) cb(); }, 280);
   setTimeout(()=>{ w.classList.remove('show','open'); }, 820);
 }
-function showKidCard(idx){
-  const k = KID_NOTES[idx]; if(!k) return;
-  $('#kidKicker').textContent = k.kicker;
-  $('#kidTitle').textContent = k.title;
-  $('#kidMsg').textContent = k.msg;
-  cue('card');
-  $('#kidModal').classList.add('open');
+function renderSuspectStrip(){
+  const host = $('#suspectBar0'); if(!host) return;
+  host.innerHTML = '';
+  SUSPECTS.forEach((sp, i) => {
+    const cleared = posCleared(sp.pos);
+    const div = document.createElement('div');
+    let cls = 'suspect-card', tag = 'POS ' + sp.pos;
+    if(i < 2 && cleared){ cls += ' cleared'; tag = 'BERSIH'; }
+    else if(i === 2 && cleared){ cls += ' culprit'; tag = 'PENYAMAR!'; }
+    div.className = cls;
+    div.innerHTML =
+      '<div class="sc-av">'+sp.init+'</div>'+
+      '<div class="sc-info"><div class="sc-name">'+sp.name+'</div><div class="sc-role">'+sp.role+'</div></div>'+
+      '<span class="sc-tag">'+tag+'</span>';
+    host.appendChild(div);
+  });
 }
-$('#kidCloseBtn').onclick = () => { cue('tap'); $('#kidModal').classList.remove('open'); };
-$('#kidModal').addEventListener('click', e => { if(e.target === $('#kidModal')){ cue('tap'); $('#kidModal').classList.remove('open'); } });
+function renderTrail(){
+  const totalSolved = Object.keys(state.answers).length;
+  const seals = [1,2,3].filter(p => posCleared(p)).length;
+  $('#trailStat').textContent = 'Segel Kasus: ' + seals + ' / 3  ·  Bukti: ' + totalSolved + ' / 12';
+  $('#p1Badge').textContent = posSolvedCount(1) + '/4';
+  $('#p2Badge').textContent = posSolvedCount(2) + '/4';
+  $('#p3Badge').textContent = posSolvedCount(3) + '/4';
+  renderSuspectStrip();
 
-function canGo(i){
-  if(i < 0 || i > 4) return false;
-  if(state.teacher) return true;
-  if(i === 3) return state.quizDone;
-  if(i === 4) return state.reflectDone;
-  return true;
+  const svg = $('#trailSvg');
+  const xs = [64, 202, 340, 478, 616, 754];
+  const ys = [32, 22, 34, 22, 34, 28];
+  let s = '';
+  for(let i=0; i<5; i++){
+    const unlocked = canGoPos(i + 1);
+    const mx = (xs[i] + xs[i+1])/2, my = (ys[i] + ys[i+1])/2 + (i%2 ? 9 : -9);
+    s += '<path d="M'+xs[i]+' '+ys[i]+' Q'+mx+' '+my+' '+xs[i+1]+' '+ys[i+1]+'" fill="none" stroke="'+(unlocked?'#9e1b1b':'#cfc4ab')+'" stroke-width="'+(unlocked?2.6:2)+'" '+(unlocked?'':'stroke-dasharray="5 5"')+'/>';
+  }
+  POS_META.forEach((m, i) => {
+    const active = i === state.cur, done = posCleared(i), unlocked = canGoPos(i);
+    s += '<g style="cursor:pointer" data-tgo="'+i+'">';
+    if(active) s += '<circle cx="'+xs[i]+'" cy="'+ys[i]+'" r="17" fill="rgba(158,27,27,.16)"/>';
+    s += '<circle cx="'+xs[i]+'" cy="'+ys[i]+'" r="12" fill="'+(active?'#1a2947':(done?'#1c6848':(unlocked?'#fcf9f2':'#eae2d1')))+'" stroke="'+(active||done?'#1a2947':(unlocked?'#9e1b1b':'#b8ac95'))+'" stroke-width="2"/>';
+    if(!unlocked){
+      s += '<rect x="'+(xs[i]-4.5)+'" y="'+(ys[i]-1)+'" width="9" height="6.5" rx="1.2" fill="#8b8270"/>';
+      s += '<path d="M'+(xs[i]-2.8)+' '+(ys[i]-1)+' V'+(ys[i]-3.5)+' A2.8 2.8 0 0 1 '+(xs[i]+2.8)+' '+(ys[i]-3.5)+' V'+(ys[i]-1)+'" fill="none" stroke="#8b8270" stroke-width="1.5"/>';
+    }else{
+      s += '<text x="'+xs[i]+'" y="'+(ys[i]+3.8)+'" text-anchor="middle" fill="'+(active||done?'#ffffff':'#1a2947')+'" font-size="10" font-weight="700" font-family="IBM Plex Mono">'+(done?'✓':i)+'</text>';
+    }
+    s += '<text x="'+xs[i]+'" y="64" text-anchor="middle" fill="'+(active?'#1a2947':(unlocked?'#464a56':'#928978'))+'" font-size="10.2" font-weight="'+(active?'700':'600')+'" font-family="Plus Jakarta Sans">'+m.code+' · '+m.short+'</text>';
+    s += '</g>';
+  });
+  svg.innerHTML = s;
+  $$('#trailSvg [data-tgo]').forEach(g => g.onclick = () => {
+    const idx = +g.dataset.tgo;
+    if(canGoPos(idx)){ cue('tap'); goPos(idx); }
+    else toast(lockedReason(idx));
+  });
 }
+
 function buildNav(){
   const nav = $('#stepNav'); nav.innerHTML = '';
-  STEP_NAMES.forEach((lbl, i) => {
+  POS_META.forEach((m, i) => {
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'step-btn';
-    b.innerHTML = '<span class="sn">'+['I','II','III','IV','V'][i]+'</span>' + lbl;
-    b.onclick = () => { cue('tap'); go(i); };
+    b.innerHTML = '<span class="sn">'+m.code+'</span>';
+    b.title = m.title;
+    b.onclick = () => {
+      if(canGoPos(i)){ cue('tap'); goPos(i); }
+      else toast(lockedReason(i));
+    };
     nav.appendChild(b);
   });
 }
 function updateNav(){
   $$('#stepNav .step-btn').forEach((b, i) => {
     b.classList.toggle('active', i === state.cur);
-    b.classList.toggle('done', i < state.cur);
-    b.disabled = !canGo(i);
+    b.classList.toggle('done', posCleared(i));
+    b.disabled = !canGoPos(i);
   });
   const tb = $('#teacherBtn');
   tb.classList.toggle('red-on', state.teacher);
   tb.setAttribute('aria-pressed', state.teacher);
   tb.textContent = state.teacher ? 'Mode Guru: Aktif' : 'Tinjau Guru';
+  renderTrail();
 }
-function go(i){
-  if(!canGo(i)) return;
-  state.cur = i;
-  $$('.screen').forEach((s, k) => s.classList.toggle('active', k === i));
+
+function setPosPane(posNum, mode){
+  state.posPane[posNum] = mode;
+  $$('#pos'+posNum+' .ps-btn').forEach(b => b.classList.toggle('active', b.dataset.ps === posNum + '-' + mode));
+  $('#pane-'+posNum+'-m').classList.toggle('active', mode === 'm');
+  $('#pane-'+posNum+'-q').classList.toggle('active', mode === 'q');
+  if(mode === 'm'){
+    if(posNum === 1) renderRelSim();
+    if(posNum === 2) renderDomainSim();
+    if(posNum === 3) renderCipher();
+  }else{
+    renderPosQuiz(posNum);
+  }
+}
+
+function goPos(p){
+  if(!canGoPos(p)){ toast(lockedReason(p)); return; }
+  state.cur = p;
+  $$('.screen').forEach((s, k) => s.classList.toggle('active', k === p));
   window.scrollTo({top:0, behavior:'auto'});
   updateNav();
-  if(i === 1) setTab(state.tab);
-  if(i === 2){ renderSuspects(); renderQuiz(); }
-  if(i === 3) renderReflect();
-  if(i === 4) renderResult();
+  if(p >= 1 && p <= 3) setPosPane(p, state.posPane[p]);
+  if(p === 4) renderReflect();
+  if(p === 5) renderResult();
 }
+
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-go]');
-  if(b){ cue('tap'); go(+b.dataset.go); }
+  if(b){ cue('tap'); goPos(+b.dataset.go); return; }
+  const ps = e.target.closest('[data-ps]');
+  if(ps){
+    cue('tap');
+    const [pStr, mode] = ps.dataset.ps.split('-');
+    setPosPane(+pStr, mode);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+});
+
+/* ================= CALLING CARD MODAL (BETWEEN POS) ================= */
+let kidNextTarget = 2;
+function showKidUnlock(posNum){
+  const k = KID_UNLOCKS[posNum - 1]; if(!k) return;
+  kidNextTarget = k.nextPos;
+  $('#kidKicker').textContent = k.kicker;
+  $('#kidTitle').textContent = k.title;
+  $('#kidMsg').textContent = k.msg;
+  $('#kidNextBtn').textContent = k.nextLabel;
+  cue('card');
+  $('#kidModal').classList.add('open');
+}
+$('#kidNextBtn').onclick = () => {
+  cue('tap');
+  $('#kidModal').classList.remove('open');
+  goPos(kidNextTarget);
+};
+$('#kidModal').addEventListener('click', e => {
+  if(e.target === $('#kidModal')){ cue('tap'); $('#kidModal').classList.remove('open'); }
 });
 
 /* ================= COVER & TOP TOOLS ================= */
@@ -1404,8 +1587,8 @@ function enterApp(asTeacher){
   keyholeWipe(() => {
     $('#cover').classList.add('gone');
     document.body.classList.remove('cover-open');
-    go(0);
-    if(asTeacher) toast('Mode Tinjau Guru aktif — semua bagian dapat dibuka bebas.');
+    goPos(0);
+    if(asTeacher) toast('Mode Tinjau Guru aktif — seluruh Pos 0 hingga Pos 5 terbuka bebas.');
   });
 }
 $('#enterBtn').onclick = () => enterApp(false);
@@ -1422,11 +1605,11 @@ $('#homeBtn').onclick = () => {
 $('#teacherBtn').onclick = () => {
   state.teacher = !state.teacher;
   cue('tap'); updateNav();
-  toast(state.teacher ? 'Mode Tinjau Guru aktif — seluruh tahap terbuka.' : 'Mode Tinjau Guru dimatikan.');
+  toast(state.teacher ? 'Mode Tinjau Guru aktif — semua kunci pos dibuka.' : 'Mode Tinjau Guru dimatikan — kembali ke mode wajib per-pos.');
 };
 $('#bgmBtn').onclick = toggleBgm;
 
-/* ================= OBJECTIVES ================= */
+/* ================= POS 0: OBJECTIVES ================= */
 function renderObjectives(){
   const ul = $('#objList'); ul.innerHTML = '';
   OBJECTIVES.forEach((t, i) => {
@@ -1440,32 +1623,15 @@ function renderObjectives(){
   });
   $('#objCount').textContent = state.obj.filter(Boolean).length + ' dari ' + OBJECTIVES.length + ' ditandai';
 }
+$('#unlockPos1Btn').onclick = () => {
+  state.pos0Cleared = true;
+  cue('ok');
+  updateNav();
+  goPos(1);
+  toast('Pos 1 (Stasiun Beika) terbuka! Pelajari Relasi lalu pecahkan 4 buktinya.');
+};
 
-/* ================= MATERI TABS & EXAMPLES ================= */
-const LAB_NOTES = [
-  {who:'agasa', name:'Prof. Agasa · Bab 1 (Relasi)', text:'“Pasangkan titik A ke B di Papan Relasi! Setiap garis merah yang kamu tarik otomatis tergambar di Koordinat Kartesius dan langsung dicek status fungsinya.”'},
-  {who:'conan', name:'Conan Edogawa · Bab 2 (Fungsi & Domain)', text:'“Perhatikan Radar Domain di bawah! Pada fungsi pecahan penyebut tak boleh nol, sedangkan pada akar nilainya harus ≥ 0. Hanya fungsi bijektif yang bisa dibalik!”'},
-  {who:'kid', name:'Phantom X · Bab 3 (Komposisi & Invers)', text:'“Heh... lihat cermin y = x pada grafik di bawah. Fungsi invers adalah bayangan cermin sempurna dari fungsi aslinya. Sanggupkah kau membalik sandiku?”'}
-];
-
-function setTab(k){
-  state.tab = k;
-  $$('.tab-btn').forEach((b, i) => b.classList.toggle('active', i === k));
-  $$('.tab-panel').forEach((p, i) => p.classList.toggle('active', i === k));
-  $('#tabPrevBtn').style.visibility = k === 0 ? 'hidden' : 'visible';
-  $('#tabNextBtn').textContent = k === 2 ? 'Mulai Deduksi Kasus (12 Soal) →' : 'Bab Berikutnya →';
-  const ln = LAB_NOTES[k];
-  $('#pAgasa').innerHTML = svgPortrait(ln.who, 'calm');
-  $('#labSpeaker').textContent = ln.name;
-  $('#labSpeakText').textContent = ln.text;
-  if(k === 0) renderRelSim();
-  if(k === 1) renderDomainSim();
-  if(k === 2) renderCipher();
-}
-$$('.tab-btn').forEach(b => b.onclick = () => { cue('tap'); setTab(+b.dataset.tab); });
-$('#tabPrevBtn').onclick = () => { if(state.tab > 0){ cue('tap'); setTab(state.tab - 1); window.scrollTo({top:0,behavior:'smooth'}); } };
-$('#tabNextBtn').onclick = () => { cue('tap'); if(state.tab < 2){ setTab(state.tab + 1); window.scrollTo({top:0,behavior:'smooth'}); } else go(2); };
-
+/* ================= EXAMPLES ================= */
 function renderExamples(){
   for(let k=0; k<3; k++){
     const ol = $('#ex'+k); ol.innerHTML = '';
@@ -1481,9 +1647,9 @@ for(let k=0; k<3; k++){
   $('#exBtn'+k).onclick = () => { if(state.ex[k] < EXAMPLES[k].length){ state.ex[k]++; cue('tap'); renderExamples(); } };
 }
 
-/* ================= ALAT 1: PAPAN RELASI & FUNGSI ================= */
+/* ================= ALAT POS 1: PAPAN RELASI ================= */
 const LN = [{id:'1',lbl:'1 (Kuroda)',y:48},{id:'2',lbl:'2 (Shiraishi)',y:108},{id:'3',lbl:'3 (Akamatsu)',y:168}];
-const RN = [{id:'a',lbl:'a (Kafe)',y:48},{id:'b',lbl:'b (Museum)',y:108},{id:'c',lbl:'c (Menara)',y:168}];
+const RN = [{id:'a',lbl:'a (Stasiun)',y:48},{id:'b',lbl:'b (Museum)',y:108},{id:'c',lbl:'c (Menara)',y:168}];
 
 function renderRelSim(){
   const aSvg = $('#arrowSvg');
@@ -1497,8 +1663,8 @@ function renderRelSim(){
     const [l, r] = k.split('-');
     const a = LN.find(n=>n.id===l), b = RN.find(n=>n.id===r);
     if(a && b){
-      const midX = 160, midY = (a.y + b.y)/2 + (a.y === b.y ? 0 : (a.y < b.y ? -8 : 8));
-      s += '<path d="M116 '+a.y+' Q'+midX+' '+midY+' 206 '+b.y+'" fill="none" stroke="#9e1b1b" stroke-width="2.2"/>';
+      const midY = (a.y + b.y)/2 + (a.y === b.y ? 0 : (a.y < b.y ? -8 : 8));
+      s += '<path d="M116 '+a.y+' Q160 '+midY+' 206 '+b.y+'" fill="none" stroke="#9e1b1b" stroke-width="2.2"/>';
       s += '<circle cx="205" cy="'+b.y+'" r="3.5" fill="#9e1b1b"/>';
     }
   });
@@ -1516,20 +1682,16 @@ function renderRelSim(){
   aSvg.innerHTML = s;
 
   $$('#arrowSvg .rl').forEach(g => g.onclick = () => {
-    cue('tap');
-    state.relSel = state.relSel === g.dataset.id ? null : g.dataset.id;
-    renderRelSim();
+    cue('tap'); state.relSel = state.relSel === g.dataset.id ? null : g.dataset.id; renderRelSim();
   });
   $$('#arrowSvg .rr').forEach(g => g.onclick = () => {
     if(!state.relSel){ toast('Pilih satu titik di Himpunan A (kiri) lebih dulu.'); return; }
     const key = state.relSel + '-' + g.dataset.id;
-    if(state.relEdges.has(key)) state.relEdges.delete(key);
-    else state.relEdges.add(key);
+    if(state.relEdges.has(key)) state.relEdges.delete(key); else state.relEdges.add(key);
     state.relSel = null; cue('tap'); renderRelSim();
   });
 
-  const cSvg = $('#cartSvg');
-  const xs = {'1':82,'2':148,'3':214}, ys = {'a':156,'b':104,'c':52};
+  const cSvg = $('#cartSvg'), xs = {'1':82,'2':148,'3':214}, ys = {'a':156,'b':104,'c':52};
   let cs = '';
   cs += '<line x1="40" y1="24" x2="40" y2="184" stroke="#1a2947" stroke-width="1.5"/>';
   cs += '<line x1="40" y1="184" x2="246" y2="184" stroke="#1a2947" stroke-width="1.5"/>';
@@ -1557,8 +1719,7 @@ function renderRelSim(){
   $('#relDkr').textContent = 'D={1,2,3} · K={a,b,c} · R={' + range.join(',') + '}';
 
   const v = $('#relVerdict'); v.className = 'verdict-bar';
-  const miss = ['1','2','3'].filter(l => outD[l] === 0);
-  const br = ['1','2','3'].filter(l => outD[l] > 1);
+  const miss = ['1','2','3'].filter(l => outD[l] === 0), br = ['1','2','3'].filter(l => outD[l] > 1);
   if(miss.length || br.length){
     v.classList.add('warn');
     const rsn = [];
@@ -1566,8 +1727,7 @@ function renderRelSim(){
     if(br.length) rsn.push('anggota A={' + br.join(',') + '} bercabang lebih dari satu');
     v.textContent = 'Relasi biasa (bukan fungsi): ' + rsn.join(' dan ') + '.';
   }else{
-    const inj = ['a','b','c'].every(r => inD[r] <= 1);
-    const sur = ['a','b','c'].every(r => inD[r] >= 1);
+    const inj = ['a','b','c'].every(r => inD[r] <= 1), sur = ['a','b','c'].every(r => inD[r] >= 1);
     if(inj && sur){
       v.classList.add('ok');
       v.textContent = 'Fungsi Bijektif (korespondensi 1-1) — Injektif sekaligus Surjektif, sehingga memiliki Fungsi Invers.';
@@ -1586,24 +1746,21 @@ $$('[data-preset]').forEach(b => b.onclick = () => {
   renderRelSim();
 });
 
-/* ================= ALAT 2: RADAR DOMAIN ALAMI (SVG GRAPH) ================= */
+/* ================= ALAT POS 2: RADAR DOMAIN ALAMI ================= */
 function renderDomainSim(){
   const k = +$('#domKSlider').value;
   $('#domKVal').textContent = k;
   const kExpr = k === 0 ? 'x' : (k > 0 ? 'x − ' + k : 'x + ' + Math.abs(k));
-  const svg = $('#domSvg');
-  const W = 560, H = 200, xMin = -6, xMax = 6, yMin = -4, yMax = 4;
+  const svg = $('#domSvg'), W = 560, H = 200, xMin = -6, xMax = 6, yMin = -4, yMax = 4;
   const sx = x => 36 + (x - xMin)/(xMax - xMin) * (W - 72);
   const sy = y => H - 24 - (y - yMin)/(yMax - yMin) * (H - 44);
   let s = '';
 
-  // Forbidden / valid shaded regions
   if(state.domMode === 'root'){
     const xk = sx(k);
     s += '<rect x="36" y="20" width="'+(xk - 36)+'" height="'+(H-44)+'" fill="rgba(158,27,27,0.08)"/>';
     s += '<rect x="'+xk+'" y="20" width="'+(W - 36 - xk)+'" height="'+(H-44)+'" fill="rgba(28,104,72,0.08)"/>';
   }
-  // Grid & axes
   for(let gx = -5; gx <= 5; gx++){
     s += '<line x1="'+sx(gx)+'" y1="20" x2="'+sx(gx)+'" y2="'+(H-24)+'" stroke="#ece5d6" stroke-width="1"/>';
     s += '<text x="'+sx(gx)+'" y="'+(H-8)+'" text-anchor="middle" fill="#727684" font-size="10" font-family="IBM Plex Mono">'+gx+'</text>';
@@ -1613,22 +1770,17 @@ function renderDomainSim(){
 
   if(state.domMode === 'frac'){
     $('#domReadout').textContent = '{x ∈ ℝ | x ≠ ' + k + '}';
-    $('#domGraphCap').textContent = 'GRAFIK f(x) = 1 / (' + kExpr + ') · GARIS MERAH = ASIMTOT x = ' + k + ' (DILARANG)';
-    // Vertical asymptote
+    $('#domGraphCap').textContent = 'GRAFIK f(x) = 1 / (' + kExpr + ') · GARIS MERAH = ASIMTOT x = ' + k;
     s += '<line x1="'+sx(k)+'" y1="20" x2="'+sx(k)+'" y2="'+(H-24)+'" stroke="#9e1b1b" stroke-width="2" stroke-dasharray="5 4"/>';
-    // Left and right hyperbola branches
-    const drawBranch = (start, end) => {
+    const drawB = (a, b) => {
       let d = '';
-      for(let x = start; x <= end; x += 0.08){
+      for(let x = a; x <= b; x += 0.08){
         const y = 1 / (x - k);
-        if(y > yMin && y < yMax){
-          d += (d ? 'L' : 'M') + sx(x).toFixed(1) + ' ' + sy(y).toFixed(1) + ' ';
-        }
+        if(y > yMin && y < yMax) d += (d ? 'L' : 'M') + sx(x).toFixed(1) + ' ' + sy(y).toFixed(1) + ' ';
       }
       return d ? '<path d="'+d+'" fill="none" stroke="#1a2947" stroke-width="2.4"/>' : '';
     };
-    s += drawBranch(xMin, k - 0.14);
-    s += drawBranch(k + 0.14, xMax);
+    s += drawB(xMin, k - 0.14) + drawB(k + 0.14, xMax);
     s += '<circle cx="'+sx(k)+'" cy="'+sy(0)+'" r="4.5" fill="#fff" stroke="#9e1b1b" stroke-width="2"/>';
   }else{
     $('#domReadout').textContent = '{x ∈ ℝ | x ≥ ' + k + '}';
@@ -1656,7 +1808,7 @@ $('#domModeRoot').onclick = () => {
 };
 $('#domKSlider').addEventListener('input', renderDomainSim);
 
-/* ================= ALAT 3: MESIN KOMPOSISI + CERMIN INVERS y = x ================= */
+/* ================= ALAT POS 3: MESIN KOMPOSISI + CERMIN y = x ================= */
 function lin(a, b, v){
   const vs = v || 'x', s = a === 1 ? vs : a + vs;
   return b === 0 ? s : s + (b > 0 ? ' + ' + b : ' − ' + Math.abs(b));
@@ -1665,8 +1817,7 @@ function renderCipher(){
   const x = +$('#sX').value, a = +$('#sA').value, b = +$('#sB').value, c = +$('#sC').value, d = +$('#sD').value;
   $('#vX').textContent = x; $('#vA').textContent = a; $('#vB').textContent = b; $('#vC').textContent = c; $('#vD').textContent = d;
 
-  const gx = c*x + d, fgx = a*gx + b;
-  const fx = a*x + b, gfx = c*fx + d;
+  const gx = c*x + d, fgx = a*gx + b, fx = a*x + b, gfx = c*fx + d;
   if(!state.invMode){
     $('#pipeOut').innerHTML =
       '<div class="p-step"><small>INPUT AWAL</small><div class="pv">x = '+x+'</div></div>'+
@@ -1688,10 +1839,7 @@ function renderCipher(){
     '<div class="cmp-cell"><b>(f ∘ g)(x)</b> = '+lin(a*c, a*d+b)+'<br>x = '+x+' menghasilkan <b>'+fgx+'</b><br>Invers: (f ∘ g)⁻¹('+fgx+') = <b>'+x+'</b></div>'+
     '<div class="cmp-cell"><b>(g ∘ f)(x)</b> = '+lin(c*a, c*b+d)+'<br>x = '+x+' menghasilkan <b>'+gfx+'</b><br><span style="color:'+(eq?'var(--green)':'var(--red)')+'">'+(eq?'Kebetulan bernilai sama pada angka ini.':'(f ∘ g)('+x+') ≠ (g ∘ f)('+x+') — tidak komutatif.')+'</span></div>';
 
-  // Mirror Graph SVG for f(x) = ax + b and f^-1(x) = (x - b)/a across y = x
-  const svg = $('#mirrorSvg');
-  const W = 560, H = 210, min = -8, max = 8;
-  const cx = W/2, cy = H/2, scale = 11;
+  const svg = $('#mirrorSvg'), W = 560, H = 210, cx = W/2, cy = H/2, scale = 11;
   const px = v => cx + v * scale, py = v => cy - v * scale;
   let s = '';
   for(let g=-8; g<=8; g+=2){
@@ -1700,22 +1848,18 @@ function renderCipher(){
   }
   s += '<line x1="'+(cx-110)+'" y1="'+cy+'" x2="'+(cx+110)+'" y2="'+cy+'" stroke="#9ca3af" stroke-width="1.2"/>';
   s += '<line x1="'+cx+'" y1="12" x2="'+cx+'" y2="'+(H-12)+'" stroke="#9ca3af" stroke-width="1.2"/>';
-  // Mirror line y = x
   s += '<line x1="'+px(-8)+'" y1="'+py(-8)+'" x2="'+px(8)+'" y2="'+py(8)+'" stroke="#a67c2e" stroke-width="1.5" stroke-dasharray="5 4"/>';
   s += '<text x="'+(px(6.2))+'" y="'+(py(7.2))+'" fill="#a67c2e" font-size="10.5" font-family="IBM Plex Mono">y = x</text>';
-  // f(x) = ax + b
-  const fLine = (x1, x2) => '<line x1="'+px(x1)+'" y1="'+py(a*x1+b)+'" x2="'+px(x2)+'" y2="'+py(a*x2+b)+'" stroke="#1a2947" stroke-width="2.4"/>';
-  const fiLine = (x1, x2) => '<line x1="'+px(x1)+'" y1="'+py((x1-b)/a)+'" x2="'+px(x2)+'" y2="'+py((x2-b)/a)+'" stroke="#9e1b1b" stroke-width="2.4"/>';
   s += '<clipPath id="gClip"><rect x="'+(cx-110)+'" y="12" width="220" height="'+(H-24)+'"/></clipPath>';
-  s += '<g clip-path="url(#gClip)">' + fLine(-8, 8) + fiLine(-8, 8);
-  // Highlight sample point (x, f(x)) and its mirror (f(x), x) if inside range
+  s += '<g clip-path="url(#gClip)">';
+  s += '<line x1="'+px(-8)+'" y1="'+py(a*-8+b)+'" x2="'+px(8)+'" y2="'+py(a*8+b)+'" stroke="#1a2947" stroke-width="2.4"/>';
+  s += '<line x1="'+px(-8)+'" y1="'+py((-8-b)/a)+'" x2="'+px(8)+'" y2="'+py((8-b)/a)+'" stroke="#9e1b1b" stroke-width="2.4"/>';
   if(Math.abs(x) <= 8 && Math.abs(fx) <= 8){
     s += '<line x1="'+px(x)+'" y1="'+py(fx)+'" x2="'+px(fx)+'" y2="'+py(x)+'" stroke="#1c6848" stroke-width="1.2" stroke-dasharray="3 3"/>';
     s += '<circle cx="'+px(x)+'" cy="'+py(fx)+'" r="4.5" fill="#1a2947" stroke="#fff" stroke-width="1.5"/>';
     s += '<circle cx="'+px(fx)+'" cy="'+py(x)+'" r="4.5" fill="#9e1b1b" stroke="#fff" stroke-width="1.5"/>';
   }
   s += '</g>';
-  // Crisp side labels
   s += '<text x="20" y="70" fill="#1a2947" font-size="11.5" font-weight="700" font-family="IBM Plex Mono">f(x) = '+lin(a,b)+'</text>';
   s += '<text x="20" y="92" fill="#727684" font-size="11" font-family="IBM Plex Mono">Titik: ('+x+', '+fx+')</text>';
   s += '<text x="'+(W-156)+'" y="118" fill="#9e1b1b" font-size="11.5" font-weight="700" font-family="IBM Plex Mono">f⁻¹(x) = (x'+(b>=0?'−'+b:'+'+Math.abs(b))+')/'+a+'</text>';
@@ -1729,37 +1873,11 @@ $('#invToggleBtn').onclick = () => {
   renderCipher();
 };
 
-/* ================= SUSPECT TRACKER ================= */
-function babSolvedCount(babIdx){
-  return Q.reduce((acc, q, i) => acc + (q.bab === babIdx && state.answers[i] ? 1 : 0), 0);
-}
-function renderSuspects(){
-  const babsDone = [0,1,2].map(b => babSolvedCount(b) === 4);
-  const doneTotal = babsDone.filter(Boolean).length;
-  $('#sealCountLabel').textContent = doneTotal + ' / 3 Babak Terbuka';
-  const grid = $('#suspectGrid'); grid.innerHTML = '';
-  SUSPECTS.forEach((sp, i) => {
-    const div = document.createElement('div');
-    let cls = 'suspect-card';
-    let tag = 'DIPERIKSA';
-    if(i < 2 && babsDone[i]){ cls += ' cleared'; tag = 'BERSIH'; }
-    else if(i === 2 && babsDone[2]){ cls += ' culprit'; tag = 'PENYAMAR!'; }
-    div.className = cls;
-    div.innerHTML =
-      '<div class="sc-av">'+sp.init+'</div>'+
-      '<div class="sc-info"><div class="sc-name">'+sp.name+'</div><div class="sc-role">'+sp.role+'</div></div>'+
-      '<span class="sc-tag">'+tag+'</span>';
-    grid.appendChild(div);
-  });
-}
-
-/* ================= SCRATCHPAD (KERTAS BURAM MATEMATIKA) ================= */
-function initScratchpad(){
-  const cv = $('#scratchCanvas'); if(!cv) return;
-  const cx = cv.getContext('2d');
-  const dpr = Math.min(2, window.devicePixelRatio || 1);
-  const rect = cv.getBoundingClientRect();
-  const w = Math.max(300, Math.round(rect.width || 680)), h = 175;
+/* ================= SCRATCHPAD ================= */
+function initScratchpad(posNum){
+  const cv = $('#scCanvas'+posNum); if(!cv) return;
+  const cx = cv.getContext('2d'), dpr = Math.min(2, window.devicePixelRatio || 1);
+  const w = Math.max(300, Math.round(cv.getBoundingClientRect().width || 680)), h = 170;
   cv.width = w * dpr; cv.height = h * dpr;
   cx.setTransform(dpr, 0, 0, dpr, 0, 0);
   cx.lineCap = 'round'; cx.lineJoin = 'round';
@@ -1776,211 +1894,217 @@ function initScratchpad(){
   };
   redraw();
 
-  let drawing = false, curStroke = null;
+  let down = false, cur = null;
   const pt = e => {
     const r = cv.getBoundingClientRect();
-    return {x: (e.clientX - r.left) / r.width * w, y: (e.clientY - r.top) / r.height * h};
+    return {x: (e.clientX - r.left)/r.width * w, y: (e.clientY - r.top)/r.height * h};
   };
   cv.onpointerdown = e => {
-    drawing = true;
-    try{ cv.setPointerCapture(e.pointerId); }catch(err){}
-    curStroke = {col: state.scratchColor, pts: [pt(e)]};
-    state.scratchStrokes.push(curStroke);
+    down = true; try{ cv.setPointerCapture(e.pointerId); }catch(err){}
+    cur = {col: state.scratchColor, pts: [pt(e)]};
+    state.scratchStrokes.push(cur);
   };
   cv.onpointermove = e => {
-    if(!drawing || !curStroke) return;
-    const p = pt(e), last = curStroke.pts[curStroke.pts.length - 1];
-    curStroke.pts.push(p);
-    cx.strokeStyle = curStroke.col; cx.lineWidth = 2.2;
-    cx.beginPath(); cx.moveTo(last.x, last.y); cx.lineTo(p.x, p.y); cx.stroke();
+    if(!down || !cur) return;
+    const p = pt(e), prev = cur.pts[cur.pts.length-1];
+    cur.pts.push(p);
+    cx.strokeStyle = cur.col; cx.lineWidth = 2.2;
+    cx.beginPath(); cx.moveTo(prev.x, prev.y); cx.lineTo(p.x, p.y); cx.stroke();
   };
-  cv.onpointerup = cv.onpointercancel = () => { drawing = false; curStroke = null; };
+  cv.onpointerup = cv.onpointercancel = () => { down = false; cur = null; };
 
-  $('#scBlack').onclick = () => { state.scratchColor = '#1a2947'; toast('Tinta Biru Tua'); };
-  $('#scRed').onclick = () => { state.scratchColor = '#9e1b1b'; toast('Tinta Merah'); };
-  $('#scUndo').onclick = () => { state.scratchStrokes.pop(); redraw(); };
-  $('#scClear').onclick = () => { state.scratchStrokes = []; redraw(); };
+  $('#scBlue'+posNum).onclick = () => { state.scratchColor = '#1a2947'; toast('Tinta Biru Tua'); };
+  $('#scRed'+posNum).onclick = () => { state.scratchColor = '#9e1b1b'; toast('Tinta Merah'); };
+  $('#scUndo'+posNum).onclick = () => { state.scratchStrokes.pop(); redraw(); };
+  $('#scClear'+posNum).onclick = () => { state.scratchStrokes = []; redraw(); };
 }
 
-/* ================= DEDUCTION QUIZ (12 SOAL) ================= */
-function renderQuiz(){
-  const box = $('#quizSheet');
-  const answeredCount = state.answers.filter(Boolean).length;
-  const okCount = state.answers.filter(a => a && a.ok).length;
+/* ================= PER-POS DEDUCTION QUIZ (4 BUKTI PER POS) ================= */
+function renderPosQuiz(posNum){
+  const box = $('#quizBox'+posNum);
+  const idxs = posQIndices(posNum);
+  const solved = posSolvedCount(posNum);
+  const okInPos = idxs.filter(i => state.answers[i] && state.answers[i].ok).length;
+  const localI = state.posQi[posNum];
+  const gIdx = idxs[localI];
+  const q = Q[gIdx];
+  const ans = state.answers[gIdx];
+  const kInfo = KID_UNLOCKS[posNum - 1];
 
-  if(state.quizDone){
-    const pct = Math.round(okCount / Q.length * 100);
-    box.innerHTML =
-      '<div class="manga-dialogue accent-red">'+
-        '<div class="portrait-frame glint" id="qConanDone"></div>'+
-        '<div class="md-body"><div class="md-speaker">Conan Edogawa · Deduksi Selesai</div>'+
-        '<div class="md-text">“Penyamaran Pak Akamatsu terbongkar! Permata Inverse Sapphire ada di Ruang 2. Kamu menjawab benar <b>'+okCount+' dari '+Q.length+' bukti</b> ('+pct+'%). Lanjutkan ke Refleksi untuk menutup berkas kasus!”</div></div>'+
-      '</div>'+
-      '<div class="q-dots" id="qDots"></div>'+
-      '<div class="actions-bar"><button class="btn btn-outline" type="button" id="reviewQBtn">Tinjau Ulang Soal</button><button class="btn btn-navy" type="button" data-go="3">Lanjut ke Refleksi &rarr;</button></div>';
-    $('#qConanDone').innerHTML = svgPortrait('conan', 'glint');
-    drawDots();
-    $('#reviewQBtn').onclick = () => { state.quizDone = false; state.qi = 0; renderQuiz(); };
-    return;
+  let bannerHtml = '';
+  if(solved === 4){
+    bannerHtml =
+      '<div class="pos-cleared-banner">'+
+        '<h3>Pos '+posNum+' Tuntas · '+okInPos+' / 4 Bukti Benar!</h3>'+
+        '<p>Seluruh bukti di Pos '+posNum+' telah diperiksa. Gerbang menuju Pos '+(posNum+1)+' sekarang terbuka!</p>'+
+        '<button class="btn btn-navy" type="button" data-go="'+kInfo.nextPos+'">'+kInfo.nextLabel+'</button>'+
+      '</div>';
   }
 
-  const q = Q[state.qi];
-  const ans = state.answers[state.qi];
   box.innerHTML =
-    '<div class="q-top"><div class="q-meta">'+q.tag+' · Bukti '+(state.qi+1)+' / '+Q.length+'</div><div class="q-score">Benar: '+okCount+' / '+Q.length+'</div></div>'+
-    '<div class="prog-track"><div class="prog-fill" style="width:'+(answeredCount/Q.length*100)+'%"></div></div>'+
-    '<div class="q-dots" id="qDots"></div>'+
+    bannerHtml +
+    '<div class="q-top"><div class="q-meta">'+q.tag+' · Bukti '+(localI+1)+' / 4</div><div class="q-score">Benar di Pos '+posNum+': '+okInPos+' / 4</div></div>'+
+    '<div class="prog-track"><div class="prog-fill" style="width:'+(solved/4*100)+'%"></div></div>'+
+    '<div class="q-dots" id="pDots'+posNum+'"></div>'+
     '<div class="manga-dialogue accent-navy" style="margin-top:0">'+
-      '<div class="portrait-frame" id="qConanFace"></div>'+
-      '<div class="md-body"><div class="md-speaker">Catatan TKP · Kasus 037</div><div class="md-text">'+q.premise+'</div></div>'+
+      '<div class="portrait-frame" id="pConanFace'+posNum+'"></div>'+
+      '<div class="md-body"><div class="md-speaker">Catatan TKP Pos '+posNum+'</div><div class="md-text">'+q.premise+'</div></div>'+
     '</div>'+
-    '<div class="q-text" id="qText"></div>'+
-    '<div class="hint-panel'+(state.hintShown?' show':'')+'" id="hintPanel"><b>Petunjuk Kacamata Pelacak:</b> '+q.hint+'</div>'+
-    '<div class="scratch-wrap'+(state.scratchOpen?' open':'')+'" id="scratchWrap">'+
-      '<div class="scratch-bar"><span>Kertas Buram Hitungan</span><div class="scratch-tools">'+
-        '<button class="chip-btn" type="button" id="scBlack">Tinta Biru</button>'+
-        '<button class="chip-btn" type="button" id="scRed">Tinta Merah</button>'+
-        '<button class="chip-btn" type="button" id="scUndo">Undo</button>'+
-        '<button class="chip-btn" type="button" id="scClear">Hapus</button>'+
+    '<div class="q-text" id="pQText'+posNum+'"></div>'+
+    '<div class="hint-panel'+(state.hintShown[gIdx]?' show':'')+'" id="pHint'+posNum+'"><b>Petunjuk Kacamata Pelacak:</b> '+q.hint+'</div>'+
+    '<div class="scratch-wrap'+(state.scratchOpen?' open':'')+'" id="scWrap'+posNum+'">'+
+      '<div class="scratch-bar"><span>Kertas Buram Pos '+posNum+'</span><div class="scratch-tools">'+
+        '<button class="chip-btn" type="button" id="scBlue'+posNum+'">Tinta Biru</button>'+
+        '<button class="chip-btn" type="button" id="scRed'+posNum+'">Tinta Merah</button>'+
+        '<button class="chip-btn" type="button" id="scUndo'+posNum+'">Undo</button>'+
+        '<button class="chip-btn" type="button" id="scClear'+posNum+'">Hapus</button>'+
       '</div></div>'+
-      '<canvas id="scratchCanvas"></canvas>'+
+      '<canvas class="scratch-canvas" id="scCanvas'+posNum+'"></canvas>'+
     '</div>'+
-    '<ul class="opts" id="optList"></ul>'+
-    '<div id="fbArea"></div>'+
+    '<ul class="opts" id="pOpts'+posNum+'"></ul>'+
+    '<div id="pFb'+posNum+'"></div>'+
     '<div class="q-foot">'+
       '<div style="display:flex;gap:8px;flex-wrap:wrap">'+
-        '<button class="btn btn-outline btn-sm" type="button" id="hintBtn">Petunjuk Kacamata</button>'+
-        '<button class="btn btn-outline btn-sm" type="button" id="scratchToggleBtn">'+(state.scratchOpen?'Tutup Kertas Buram':'Buka Kertas Buram')+'</button>'+
+        '<button class="btn btn-outline btn-sm" type="button" id="pHintBtn'+posNum+'">Petunjuk Kacamata</button>'+
+        '<button class="btn btn-outline btn-sm" type="button" id="pScBtn'+posNum+'">'+(state.scratchOpen?'Tutup Kertas Buram':'Buka Kertas Buram')+'</button>'+
+        '<button class="btn btn-outline btn-sm" type="button" data-ps="'+posNum+'-m">&larr; Lihat Materi Pos '+posNum+'</button>'+
       '</div>'+
       '<span class="kbd-line">Keyboard: [A–E] pilih · [Enter] lanjut</span>'+
     '</div>';
 
-  $('#qConanFace').innerHTML = svgPortrait('conan', ans && ans.ok ? 'glint' : 'calm');
-  $('#qText').textContent = q.q;
+  $('#pConanFace'+posNum).innerHTML = svgPortrait('conan', ans && ans.ok ? 'glint' : 'calm');
+  $('#pQText'+posNum).textContent = q.q;
 
-  const ul = $('#optList');
+  const dots = $('#pDots'+posNum);
+  idxs.forEach((gi, li) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'q-dot'; b.textContent = li + 1;
+    const a = state.answers[gi];
+    if(a) b.classList.add(a.ok ? 'ok' : 'bad');
+    if(li === localI) b.classList.add('cur');
+    b.onclick = () => {
+      cue('tap'); state.posQi[posNum] = li; state.scratchStrokes = []; renderPosQuiz(posNum);
+    };
+    dots.appendChild(b);
+  });
+
+  const ul = $('#pOpts'+posNum);
   q.o.forEach((txt, i) => {
     const li = document.createElement('li');
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'opt';
     b.innerHTML = '<span class="ltr">'+LET[i]+'</span><span class="ot"></span>';
     b.querySelector('.ot').textContent = txt;
-    b.onclick = () => pick(i);
+    b.onclick = () => pickPosAnswer(posNum, gIdx, i);
     li.appendChild(b); ul.appendChild(li);
   });
 
-  $('#hintBtn').onclick = () => {
-    state.hintShown = true; cue('tap');
-    $('#hintPanel').classList.add('show');
-    $('#hintBtn').disabled = true;
+  $('#pHintBtn'+posNum).onclick = () => {
+    state.hintShown[gIdx] = true; cue('tap');
+    $('#pHint'+posNum).classList.add('show');
+    $('#pHintBtn'+posNum).disabled = true;
   };
-  if(state.hintShown || ans) $('#hintBtn').disabled = true;
+  if(state.hintShown[gIdx] || ans) $('#pHintBtn'+posNum).disabled = true;
 
-  $('#scratchToggleBtn').onclick = () => {
+  $('#pScBtn'+posNum).onclick = () => {
     state.scratchOpen = !state.scratchOpen; cue('tap');
-    $('#scratchWrap').classList.toggle('open', state.scratchOpen);
-    $('#scratchToggleBtn').textContent = state.scratchOpen ? 'Tutup Kertas Buram' : 'Buka Kertas Buram';
-    if(state.scratchOpen) initScratchpad();
+    $('#scWrap'+posNum).classList.toggle('open', state.scratchOpen);
+    $('#pScBtn'+posNum).textContent = state.scratchOpen ? 'Tutup Kertas Buram' : 'Buka Kertas Buram';
+    if(state.scratchOpen) initScratchpad(posNum);
   };
-  if(state.scratchOpen) initScratchpad();
+  if(state.scratchOpen) initScratchpad(posNum);
 
-  drawDots();
-  if(ans) showFeedback(ans.pick, true);
+  if(ans) renderPosFeedback(posNum, gIdx, ans.pick, true);
 }
 
-function drawDots(){
-  const d = $('#qDots'); if(!d) return; d.innerHTML = '';
-  for(let i=0; i<Q.length; i++){
-    const b = document.createElement('button');
-    b.type = 'button'; b.className = 'q-dot'; b.textContent = i + 1;
-    const a = state.answers[i];
-    if(a) b.classList.add(a.ok ? 'ok' : 'bad');
-    if(!state.quizDone && i === state.qi) b.classList.add('cur');
-    b.onclick = () => {
-      if(state.teacher || a || i <= state.answers.filter(Boolean).length){
-        cue('tap'); state.quizDone = false; state.qi = i; state.hintShown = false; state.scratchStrokes = []; renderQuiz();
-      }
-    };
-    d.appendChild(b);
-  }
-}
-
-function pick(i){
-  if(state.answers[state.qi]) return;
-  const ok = i === Q[state.qi].a;
-  state.answers[state.qi] = {pick: i, ok};
+function pickPosAnswer(posNum, gIdx, pickIdx){
+  if(state.answers[gIdx]) return;
+  const ok = pickIdx === Q[gIdx].a;
+  state.answers[gIdx] = {pick: pickIdx, ok};
   cue(ok ? 'ok' : 'bad');
   if(ok){
-    const face = $('#qConanFace');
+    const face = $('#pConanFace'+posNum);
     if(face){ face.innerHTML = svgPortrait('conan', 'glint'); face.classList.remove('glint'); void face.offsetWidth; face.classList.add('glint'); }
   }
-  renderSuspects();
-  showFeedback(i, false);
+  updateNav();
+  renderPosFeedback(posNum, gIdx, pickIdx, false);
 }
 
-function showFeedback(pickIdx, restored){
-  const q = Q[state.qi], ok = pickIdx === q.a;
-  $$('#optList .opt').forEach((b, k) => {
+function renderPosFeedback(posNum, gIdx, pickIdx, restored){
+  const q = Q[gIdx], ok = pickIdx === q.a;
+  $$('#pOpts'+posNum+' .opt').forEach((b, k) => {
     b.disabled = true;
     if(k === q.a) b.classList.add('correct');
     else if(k === pickIdx) b.classList.add('wrong');
     else b.classList.add('dim');
   });
-  $('#hintBtn').disabled = true;
-  const last = state.qi === Q.length - 1;
-  $('#fbArea').innerHTML =
+  $('#pHintBtn'+posNum).disabled = true;
+
+  const idxs = posQIndices(posNum);
+  const nextUnsolvedLocal = idxs.findIndex(gi => !state.answers[gi]);
+  const allPosDone = nextUnsolvedLocal === -1;
+  const kInfo = KID_UNLOCKS[posNum - 1];
+  const btnText = allPosDone ? kInfo.nextLabel : 'Bukti Berikutnya di Pos '+posNum+' →';
+
+  $('#pFb'+posNum).innerHTML =
     '<div class="fb-card '+(ok?'':'bad')+'">'+
       '<div class="fb-head"><div class="fb-title">'+(ok?'Deduksi Tepat! Kebenaran hanya ada satu!':'Belum Tepat — Simak Pembahasan')+'</div><span class="ink-stamp">'+(ok?'TERBUKTI':'REVISI')+'</span></div>'+
       '<div class="fb-body"><b>Jawaban benar: '+LET[q.a]+'.</b> '+q.e+'</div>'+
     '</div>'+
     '<div style="display:flex;justify-content:flex-end;margin-bottom:10px">'+
-      '<button class="btn btn-navy" type="button" id="nextQBtn">'+(last ? 'Ungkap Pelaku Utama →' : 'Bukti Berikutnya →')+'</button>'+
+      '<button class="btn btn-navy" type="button" id="pNextBtn'+posNum+'">'+btnText+'</button>'+
     '</div>';
-  $('#nextQBtn').onclick = advanceQ;
-  if(!restored) $('#nextQBtn').focus({preventScroll:true});
-  drawDots();
-  if(state.answers.filter(Boolean).length === Q.length){ state.quizDone = true; updateNav(); }
-}
 
-function advanceQ(){
-  cue('tap');
-  const prevBab = Q[state.qi].bab;
-  state.hintShown = false;
-  state.scratchStrokes = [];
-  if(state.qi < Q.length - 1){
-    state.qi++;
-    renderQuiz();
-    window.scrollTo({top:0, behavior:'smooth'});
-    // Trigger Phantom X Calling Card when crossing Babak 1->2 or 2->3!
-    if(prevBab === 0 && babSolvedCount(0) === 4 && !state.kidSeen[0]){
-      state.kidSeen[0] = true; showKidCard(0);
-    }else if(prevBab === 1 && babSolvedCount(1) === 4 && !state.kidSeen[1]){
-      state.kidSeen[1] = true; showKidCard(1);
+  $('#pNextBtn'+posNum).onclick = () => {
+    cue('tap');
+    state.scratchStrokes = [];
+    if(allPosDone){
+      if(!state.kidSeen[posNum - 1]){
+        state.kidSeen[posNum - 1] = true;
+        showKidUnlock(posNum);
+      }else{
+        goPos(kInfo.nextPos);
+      }
+    }else{
+      state.posQi[posNum] = nextUnsolvedLocal;
+      renderPosQuiz(posNum);
+      window.scrollTo({top:0, behavior:'smooth'});
     }
-  }else{
-    state.quizDone = true; updateNav(); renderQuiz(); window.scrollTo({top:0, behavior:'smooth'});
+  };
+  if(!restored){
+    $('#pNextBtn'+posNum).focus({preventScroll:true});
+    if(allPosDone && !state.kidSeen[posNum - 1]){
+      state.kidSeen[posNum - 1] = true;
+      setTimeout(() => showKidUnlock(posNum), 450);
+    }
   }
 }
 
 document.addEventListener('keydown', e => {
-  if(state.cur !== 2 || state.quizDone || !$('#cover').classList.contains('gone') || $('#kidModal').classList.contains('open')) return;
+  if(!$('#cover').classList.contains('gone') || $('#kidModal').classList.contains('open')) return;
+  if(state.cur < 1 || state.cur > 3 || state.posPane[state.cur] !== 'q') return;
   if(e.target.matches('input,textarea,select')) return;
-  if(state.answers[state.qi]){
-    if(e.key === 'Enter'){ e.preventDefault(); advanceQ(); }
+  const posNum = state.cur;
+  const gIdx = posQIndices(posNum)[state.posQi[posNum]];
+  if(state.answers[gIdx]){
+    if(e.key === 'Enter'){
+      const btn = $('#pNextBtn'+posNum);
+      if(btn){ e.preventDefault(); btn.click(); }
+    }
     return;
   }
   const k = 'abcde'.indexOf(e.key.toLowerCase());
-  if(e.key.length === 1 && k > -1 && !e.ctrlKey && !e.metaKey) pick(k);
+  if(e.key.length === 1 && k > -1 && !e.ctrlKey && !e.metaKey) pickPosAnswer(posNum, gIdx, k);
 });
 
-/* ================= REFLECTION ================= */
+/* ================= POS 4: REFLEKSI ================= */
 function renderReflect(){
   const f = $('#refForm');
   let h = '';
   REF_QS.forEach((r, i) => {
     h += '<div class="rq"><h4><span>'+(i+1)+'.</span>'+r.t+'</h4>';
     if(r.part){
-      h += '<select id="rp'+i+'"><option value="">— Pilih bagian materi —</option>'+REF_PARTS.map(p=>'<option'+(state.parts[i]===p?' selected':'')+'>'+p+'</option>').join('')+'</select>';
+      h += '<select id="rp'+i+'"><option value="">— Pilih pos/materi —</option>'+REF_PARTS.map(p=>'<option'+(state.parts[i]===p?' selected':'')+'>'+p+'</option>').join('')+'</select>';
     }
     h += '<div class="scale">';
     for(let v=1; v<=5; v++){
@@ -1990,10 +2114,10 @@ function renderReflect(){
     h += '</div></div>';
   });
   h += '<div class="rq"><h4><span>6.</span>Catatan Penyelidik</h4>'+
-    '<label style="font-size:12.5px;color:var(--muted)">Kesan belajarmu hari ini:</label><textarea id="rt1" maxlength="400" placeholder="Bagian mana yang paling membantumu paham?">'+state.notes.t1+'</textarea>'+
+    '<label style="font-size:12.5px;color:var(--muted)">Kesan belajar lewat investigasi per-pos ini:</label><textarea id="rt1" maxlength="400" placeholder="Bagian mana yang paling membantumu paham?">'+state.notes.t1+'</textarea>'+
     '<label style="font-size:12.5px;color:var(--muted);display:block;margin-top:8px">Hal penting yang baru kamu pahami:</label><textarea id="rt3" maxlength="400" placeholder="Mis. grafik invers adalah cerminan terhadap garis y = x...">'+state.notes.t3+'</textarea></div>'+
     '<div class="err-txt" id="refErr"></div>'+
-    '<div class="actions-bar"><span></span><button class="btn btn-red" type="submit">Cap Berkas CASE CLOSED &rarr;</button></div>';
+    '<div class="actions-bar"><span></span><button class="btn btn-red" type="submit">Buka Pos 5 · Cap Berkas CASE CLOSED &rarr;</button></div>';
   f.innerHTML = h;
   f.onsubmit = e => {
     e.preventDefault();
@@ -2016,23 +2140,23 @@ function renderReflect(){
     state.reflectDone = true;
     cue('stamp');
     updateNav();
-    keyholeWipe(() => go(4));
+    keyholeWipe(() => goPos(5));
   };
 }
 
-/* ================= CASE CLOSED & VINTAGE DOSSIER PNG ================= */
+/* ================= POS 5: CASE CLOSED & CERTIFICATE PNG ================= */
 function getRank(pct){
-  if(pct >= 90) return ['Detektif Utama · Silver Bullet', 'Deduksi luar biasa tajam. Penyamaran Phantom X terbongkar tuntas dan seluruh konsep Relasi, Fungsi, Komposisi, serta Invers kamu kuasai!'];
-  if(pct >= 80) return ['Inspektur Beika', 'Analisis kuat dan sangat rapi. Sedikit ketelitian lagi untuk mencapai penguasaan sempurna!'];
-  if(pct >= 70) return ['Asisten Detektif', 'Fondasi Relasi, Fungsi, dan Invers sudah kokoh. Ulangi bagian contoh bertahap agar makin lancar.'];
-  return ['Detektif Pemula', 'Setiap penyelidik hebat berawal dari latihan. Buka kembali Lab Forensik dan pecahkan kasusnya sekali lagi.'];
+  if(pct >= 90) return ['Detektif Utama · Silver Bullet', 'Deduksi luar biasa tajam! Ketiga Pos TKP dituntaskan, penyamaran Phantom X terbongkar, dan seluruh konsep Relasi, Fungsi, Komposisi & Invers dikuasai.'];
+  if(pct >= 80) return ['Inspektur Beika', 'Analisis kuat dan rapi di setiap Pos. Sedikit ketelitian lagi menuju nilai sempurna!'];
+  if(pct >= 70) return ['Asisten Detektif', 'Fondasi Relasi, Fungsi, dan Invers sudah kokoh. Ulangi pos yang masih menantang agar makin lancar.'];
+  return ['Detektif Pemula', 'Setiap penyelidik hebat mulai dari latihan. Ulangi materi di tiap Pos dan pecahkan kasusnya lagi!'];
 }
 
 function renderResult(){
-  const okTotal = state.answers.filter(a => a && a.ok).length;
+  const okTotal = Object.values(state.answers).filter(a => a && a.ok).length;
   const pct = Math.round(okTotal / Q.length * 100);
   const [rank, desc] = getRank(pct);
-  const babOk = [0,1,2].map(b => Q.reduce((acc, q, i) => acc + (q.bab === b && state.answers[i] && state.answers[i].ok ? 1 : 0), 0));
+  const pOk = [1,2,3].map(p => posQIndices(p).filter(i => state.answers[i] && state.answers[i].ok).length);
   const vals = Object.values(state.scales);
   const avg = vals.length ? (vals.reduce((a,b)=>a+b,0)/vals.length).toFixed(1) : '0.0';
 
@@ -2046,22 +2170,22 @@ function renderResult(){
     '<div class="manga-dialogue accent-red">'+
       '<div class="portrait-frame glint" id="resConan"></div>'+
       '<div class="md-body"><div class="md-speaker">Conan Edogawa · Penutup Kasus 037</div>'+
-      '<div class="md-text">“Berkat deduksimu, penyamaran Pak Akamatsu berhasil diungkap dan permata <b>Inverse Sapphire</b> kembali aman ke Museum Beika. Simpan Kartu Detektifmu sebagai bukti penyelesaian!”</div></div>'+
+      '<div class="md-text">“Berkat investigasimu dari Pos 1 hingga Pos 3, penyamaran Pak Akamatsu berhasil dibongkar dan permata <b>Inverse Sapphire</b> kembali aman. Unduh Kartu Detektifmu sebagai bukti penyelesaian!”</div></div>'+
     '</div>'+
     '<div class="stat-grid">'+
       '<div class="stat-box"><div class="sv">'+pct+'%</div><div class="sl">Nilai Akhir</div></div>'+
-      '<div class="stat-box"><div class="sv">'+okTotal+'/12</div><div class="sl">Jawaban Benar</div></div>'+
+      '<div class="stat-box"><div class="sv">'+okTotal+'/12</div><div class="sl">Bukti Benar</div></div>'+
       '<div class="stat-box"><div class="sv">'+(okTotal*10)+'</div><div class="sl">Skor</div></div>'+
       '<div class="stat-box"><div class="sv">'+avg+'/5</div><div class="sl">Refleksi</div></div>'+
     '</div>'+
     '<div class="bab-grid">'+
-      '<div class="bab-cell"><span>Bab 1 · Relasi (35)</span><b>'+babOk[0]+' / 4</b></div>'+
-      '<div class="bab-cell"><span>Bab 2 · Fungsi (36)</span><b>'+babOk[1]+' / 4</b></div>'+
-      '<div class="bab-cell"><span>Bab 3 · Komp &amp; Inv (37)</span><b>'+babOk[2]+' / 4</b></div>'+
+      '<div class="bab-cell"><span>Pos 1 · Relasi (35)</span><b>'+pOk[0]+' / 4</b></div>'+
+      '<div class="bab-cell"><span>Pos 2 · Fungsi (36)</span><b>'+pOk[1]+' / 4</b></div>'+
+      '<div class="bab-cell"><span>Pos 3 · Komp &amp; Inv (37)</span><b>'+pOk[2]+' / 4</b></div>'+
     '</div>'+
     '<div class="actions-bar" style="justify-content:center">'+
       '<button class="btn btn-navy" type="button" id="dlCardBtn">Unduh Kartu Detektif (PNG)</button>'+
-      '<button class="btn btn-outline" type="button" id="resetBtn">Mulai Ulang Kasus</button>'+
+      '<button class="btn btn-outline" type="button" id="resetBtn">Mulai Ulang dari Pos 0</button>'+
     '</div>';
 
   $('#resConan').innerHTML = svgPortrait('conan', 'glint');
@@ -2073,14 +2197,13 @@ function downloadCardPNG(){
   cue('stamp');
   const c = document.createElement('canvas'); c.width = 960; c.height = 600;
   const x = c.getContext('2d'), W = c.width, H = c.height;
-  const okTotal = state.answers.filter(a => a && a.ok).length;
+  const okTotal = Object.values(state.answers).filter(a => a && a.ok).length;
   const pct = Math.round(okTotal / Q.length * 100);
   const [rank] = getRank(pct);
-  const babOk = [0,1,2].map(b => Q.reduce((acc, q, i) => acc + (q.bab === b && state.answers[i] && state.answers[i].ok ? 1 : 0), 0));
+  const pOk = [1,2,3].map(p => posQIndices(p).filter(i => state.answers[i] && state.answers[i].ok).length);
   const note = state.notes.t3 || 'Kebenaran hanya ada satu — setiap fungsi bijektif selalu memiliki fungsi invers.';
 
   x.fillStyle = '#f4efe4'; x.fillRect(0, 0, W, H);
-  // Subtle paper dot grain
   x.fillStyle = 'rgba(26,41,71,0.035)';
   for(let gx=24; gx<W-24; gx+=22){ for(let gy=24; gy<H-24; gy+=22){ x.fillRect(gx, gy, 1.5, 1.5); } }
   x.strokeStyle = '#1a2947'; x.lineWidth = 3; x.strokeRect(22, 22, W-44, H-44);
@@ -2092,10 +2215,8 @@ function downloadCardPNG(){
   x.textAlign = 'right'; x.fillStyle = '#d6ccb7';
   x.fillText('FUNGSI KOMPOSISI & INVERS', W-56, 69);
 
-  // Keyhole wax emblem
   x.beginPath(); x.arc(118, 190, 48, 0, Math.PI*2);
-  x.fillStyle = '#8f1d1d'; x.fill();
-  x.strokeStyle = '#f4efe4'; x.lineWidth = 2; x.stroke();
+  x.fillStyle = '#8f1d1d'; x.fill(); x.strokeStyle = '#f4efe4'; x.lineWidth = 2; x.stroke();
   x.fillStyle = '#f4efe4';
   x.beginPath(); x.arc(118, 177, 13, 0, Math.PI*2); x.fill();
   x.beginPath(); x.moveTo(108, 187); x.lineTo(128, 187); x.lineTo(133, 218); x.lineTo(103, 218); x.closePath(); x.fill();
@@ -2108,7 +2229,6 @@ function downloadCardPNG(){
   x.fillStyle = '#464a56'; x.font = '500 16px "Plus Jakarta Sans", sans-serif';
   x.fillText('Kelas ' + state.kelas + '  ·  ' + rank, 194, 224);
 
-  // Angled crimson stamp
   x.save();
   x.translate(W - 144, 184); x.rotate(-0.14);
   x.strokeStyle = '#9e1b1b'; x.lineWidth = 3.5; x.strokeRect(-84, -23, 168, 46);
@@ -2121,7 +2241,7 @@ function downloadCardPNG(){
     ['NILAI AKHIR', pct + '%'],
     ['BUKTI BENAR', okTotal + ' / 12'],
     ['SKOR', String(okTotal * 10)],
-    ['BAB 1·2·3', babOk.join(' · ')]
+    ['POS 1·2·3', pOk.join(' · ')]
   ];
   stats.forEach((st, i) => {
     const bx = 56 + i * 216;
@@ -2152,7 +2272,7 @@ function downloadCardPNG(){
   if(line.trim() && yy <= 488) x.fillText(line.trim(), W/2, yy);
 
   x.fillStyle = '#727684'; x.font = '500 11.5px "IBM Plex Mono", monospace';
-  x.fillText('Silabus 35–37: Relasi, Fungsi, Fungsi Komposisi & Invers  ·  ' + new Date().toLocaleDateString('id-ID'), W/2, 540);
+  x.fillText('Investigasi Per-Pos · Silabus 35–37: Relasi, Fungsi, Komposisi & Invers  ·  ' + new Date().toLocaleDateString('id-ID'), W/2, 540);
 
   const a = document.createElement('a');
   a.download = 'Kartu-Detektif-Kasus037-' + state.name.replace(/\s+/g,'_') + '.png';
@@ -2164,10 +2284,11 @@ function downloadCardPNG(){
 function resetAll(){
   cue('tap');
   Object.assign(state, {
-    cur:0, tab:0, obj:[false,false,false,false,false], ex:[1,1,1],
+    cur:0, pos0Cleared:false, obj:[false,false,false,false,false], ex:[1,1,1],
     relEdges:new Set(['1-a','2-b','3-c']), relSel:null, domMode:'frac', invMode:false,
-    qi:0, answers:[], hintShown:false, scratchOpen:false, scratchStrokes:[],
-    kidSeen:[false,false], quizDone:false, reflectDone:false,
+    posPane:{1:'m',2:'m',3:'m'}, posQi:{1:0,2:0,3:0},
+    answers:{}, hintShown:{}, scratchOpen:false, scratchStrokes:[],
+    kidSeen:[false,false,false], reflectDone:false,
     scales:{}, parts:{}, notes:{t1:'',t3:''}
   });
   $('#invToggleBtn').textContent = 'Balikkan Arah (Invers): Off';
@@ -2178,7 +2299,6 @@ function resetAll(){
   renderRelSim();
   renderDomainSim();
   renderCipher();
-  renderSuspects();
   updateNav();
   keyholeWipe(() => {
     $('#cover').classList.remove('gone');
@@ -2186,10 +2306,12 @@ function resetAll(){
   });
 }
 
-/* ================= INIT PORTRAITS & APP ================= */
+/* ================= INIT ================= */
 $('#coverPortrait').innerHTML = svgPortrait('conan', 'glint');
 $('#pMegure').innerHTML = svgPortrait('megure', 'calm');
-$('#pAgasa').innerHTML = svgPortrait('agasa', 'calm');
+$('#pAgasa1').innerHTML = svgPortrait('agasa', 'calm');
+$('#pConan2').innerHTML = svgPortrait('conan', 'calm');
+$('#pKid3').innerHTML = svgPortrait('kid', 'calm');
 $('#pRan').innerHTML = svgPortrait('ran', 'calm');
 buildNav();
 renderObjectives();
@@ -2197,7 +2319,6 @@ renderExamples();
 renderRelSim();
 renderDomainSim();
 renderCipher();
-renderSuspects();
 updateNav();
 })();
 </script>
